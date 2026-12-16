@@ -1,0 +1,94 @@
+{
+  "updatedAt": "2026-12-16T22:45:00Z",
+  "generatedBy": "verified-baseline",
+  "headline": "Capabilities and productivity are accelerating. Tech payrolls are shrinking, broad unemployment isn’t, and banks are calm.",
+  "lede": "Online feeds swing between “AI is a bubble” and “pull your cash before the economy shutters.” Public federal data shows a clearer picture: real technical and productivity gains are underway, job pressure is currently concentrated in information and tech roles rather than the wider workforce, and cyber warnings have not produced a bank run.",
+  "pillars": {
+    "capabilities": {
+      "badge": "Accelerating",
+      "tone": "fast",
+      "summary": "Frontier task horizons have passed 17 hours on METR v1.1 (doubling every ~4.2 months since 2023), and an embedded audit found ~1.9× faster internal AI R&D at Anthropic."
+    },
+    "productivity": {
+      "badge": "Rising",
+      "tone": "calm",
+      "summary": "U.S. real output per hour is growing more than twice as fast as the 2010–2019 pre-AI trend."
+    },
+    "jobs": {
+      "badge": "Split",
+      "tone": "elevated",
+      "summary": "Broad U.S. unemployment and weekly jobless claims remain healthy, while Information sector payrolls have steadily contracted over the past year."
+    },
+    "security": {
+      "badge": "Elevated",
+      "tone": "elevated",
+      "summary": "Unreleased frontier models uncovered classical encryption weaknesses (Dec 5), accelerating 2027 post-quantum migration. No active consumer bank breaches."
+    },
+    "banking": {
+      "badge": "No Bank Run",
+      "tone": "calm",
+      "summary": "Physical cash demand is running above a usual December (about one-quarter the scale of Y2K or COVID), while deposits and Fed emergency loans remain steady."
+    }
+  },
+  "whatsNew": [
+    {
+      "title": "Recursive AI R&D speedup",
+      "date": "2026-11-05",
+      "sourceLabel": "METR Audit",
+      "sourceUrl": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "badge": "Verified",
+      "tone": "fast",
+      "summary": "An 11-week embedded evaluation at Anthropic found capability progress sped up to ~1.9× its historical rate since late 2025, driven primarily by AI accelerating internal engineering rather than larger training clusters."
+    },
+    {
+      "title": "Classical cryptography weaknesses",
+      "date": "2026-12-05",
+      "sourceLabel": "Anthropic & OpenAI",
+      "sourceUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "badge": "New risk",
+      "tone": "elevated",
+      "summary": "Both labs jointly confirmed unreleased frontier models independently found pre-existing mathematical weaknesses in classical internet cryptography, accelerating post-quantum encryption (PQC) timelines to 2027. NIST post-quantum standards remain unbroken."
+    },
+    {
+      "title": "Autonomous vulnerability discovery",
+      "date": "2026-11-09",
+      "sourceLabel": "Anthropic / Glasswing",
+      "sourceUrl": "https://www.anthropic.com/glasswing",
+      "badge": "Active shift",
+      "tone": "elevated",
+      "summary": "Frontier models (Claude Mythos / Fable 5.2, GPT-6.2/6.3) can autonomously discover and chain zero-days at machine speed, leading labs to restrict unrestricted cyber weights to vetted defenders and major banks."
+    }
+  ],
+  "securityReality": [
+    {
+      "lead": "Dec 5 cryptography warning",
+      "detail": "Anthropic and OpenAI models uncovered weaknesses in classical encryption, prompting NSA/CISA and major tech firms to pull PQC upgrades forward to 2027."
+    },
+    {
+      "lead": "Faster cyber intrusions",
+      "detail": "CISA and the FBI warned defenders about agentic AI offensive frameworks, and Treasury’s FinCEN experienced a limited compliance-portal incident on Nov 25."
+    },
+    {
+      "lead": "72-hour resilience guidance",
+      "detail": "Canada’s Cyber Centre and Bank of Canada (Dec 15) advised keeping a small reserve of bills for temporary payment rail disruptions—precautionary planning, not an imminent shutdown."
+    }
+  ],
+  "securitySpin": [
+    {
+      "lead": "“Banks going out for 2 months”",
+      "detail": "Microsoft President Brad Smith warned infrastructure could see an AI cyber incident within 60 days while lobbying for 2027 AI safety legislation—he did not predict bank closures or advise pulling cash."
+    },
+    {
+      "lead": "“Drain your bank account”",
+      "detail": "Even commentators advising basic spare cash (such as Dan Bongino) explicitly told listeners not to drain their bank accounts."
+    },
+    {
+      "lead": "Headline velocity vs. everyday panic",
+      "detail": "Cash-panic news coverage surged sharply over 24 hours, while everyday Wikipedia lookups for “Bank run” stayed close to their 30-day baseline."
+    }
+  ],
+  "notes": {
+    "layoffsNote": "Separately, outplacement firm Challenger, Gray & Christmas tracked 20,992 AI-attributed U.S. layoff announcements in November 2026 (28% of monthly cuts), even as headline national unemployment stayed calm.",
+    "marketsNote": "Polymarket’s “AI bubble burst in 2026?” resolved Yes on Dec 16 purely on hardware-stock drawdown triggers (NVDA closing -50.2% off its peak alongside SOXX and SMCI), while frontier lab equity (ANT) traded near all-time highs."
+  }
+}

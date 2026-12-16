@@ -1,0 +1,64 @@
+name: Update Live Data & Editorial
+
+on:
+  schedule:
+    # Daily morning sync (7:00 AM ET / 12:00 UTC)
+    - cron: '0 12 * * *'
+    # Thursdays 15 min after Federal Reserve H.4.1 release (4:45 PM ET / 21:45 UTC)
+    - cron: '45 21 * * 4'
+    # Fridays after BLS Employment Situation & Fed H.8 releases (9:00 AM ET / 14:00 UTC)
+    - cron: '0 14 * * 5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-update
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch deterministic public datasets (METR, FRED, Yahoo, Polymarket, Wiki, RSS)
+        run: npm run update:data
+
+      - name: Synthesize & fact-check editorial update (runs if any LLM secret is configured)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EDITORIAL_PROVIDER: ${{ vars.EDITORIAL_PROVIDER }}
+          EDITORIAL_MODEL: ${{ vars.EDITORIAL_MODEL }}
+        run: npm run update:editorial
+
+      - name: Run deterministic verification gate
+        run: npm run verify -- --check-links
+
+      - name: Verify production static build
+        run: npm run build
+
+      - name: Commit and push updated snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/metrics.json public/data/editorial.json public/data/news-inbox.json
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git commit -m "data: automated update ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git push

@@ -1,0 +1,27 @@
+{
+  "name": "where-are-we-with-ai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "update:data": "node scripts/fetch-data.mjs",
+    "update:editorial": "node scripts/update-editorial.mjs",
+    "verify": "node scripts/verify-editorial.mjs",
+    "update:all": "npm run update:data && npm run update:editorial && npm run verify"
+  },
+  "dependencies": {
+    "js-yaml": "^4.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

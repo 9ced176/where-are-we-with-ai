@@ -1,0 +1,1341 @@
+{
+  "generatedAt": "2026-12-16T22:47:42.539Z",
+  "metr": {
+    "sourceUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
+    "benchmarkName": "METR-Horizon-v1.1",
+    "doublingTimeDaysAllTime": 187.8,
+    "doublingTimeDaysFrom2023": 128.7,
+    "doublingTimeCiLow": 104.4,
+    "doublingTimeCiHigh": 158,
+    "modelCount": 26,
+    "latestSota": {
+      "id": "claude_mythos_preview_early_inspect",
+      "name": "Claude Mythos Preview",
+      "releaseDate": "2026-04-07",
+      "isSota": true,
+      "p50Minutes": 1044.78,
+      "p50CiLow": 508.88,
+      "p50CiHigh": 3304.26,
+      "p80Minutes": 185.91,
+      "averageScore": 0.852
+    },
+    "sotaModels": [
+      {
+        "id": "gpt2",
+        "name": "gpt2",
+        "releaseDate": "2019-02-14",
+        "isSota": true,
+        "p50Minutes": 0.05,
+        "p50CiLow": 0.01,
+        "p50CiHigh": 0.14,
+        "p80Minutes": 0.01,
+        "averageScore": 0.101
+      },
+      {
+        "id": "davinci_002",
+        "name": "davinci 002",
+        "releaseDate": "2020-05-28",
+        "isSota": true,
+        "p50Minutes": 0.14,
+        "p50CiLow": 0.09,
+        "p50CiHigh": 0.22,
+        "p80Minutes": 0.06,
+        "averageScore": 0.162
+      },
+      {
+        "id": "gpt_3_5_turbo_instruct",
+        "name": "GPT-3.5 turbo instruct",
+        "releaseDate": "2022-03-15",
+        "isSota": true,
+        "p50Minutes": 0.6,
+        "p50CiLow": 0.26,
+        "p50CiHigh": 1.12,
+        "p80Minutes": 0.26,
+        "averageScore": 0.215
+      },
+      {
+        "id": "gpt_4",
+        "name": "GPT-4",
+        "releaseDate": "2023-03-14",
+        "isSota": true,
+        "p50Minutes": 3.99,
+        "p50CiLow": 1.93,
+        "p50CiHigh": 8,
+        "p80Minutes": 0.89,
+        "averageScore": 0.293
+      },
+      {
+        "id": "gpt_4_1106_inspect",
+        "name": "GPT-4 1106",
+        "releaseDate": "2023-11-06",
+        "isSota": true,
+        "p50Minutes": 4.04,
+        "p50CiLow": 1.87,
+        "p50CiHigh": 8.44,
+        "p80Minutes": 0.78,
+        "averageScore": 0.289
+      },
+      {
+        "id": "gpt_4o_inspect",
+        "name": "GPT-4o",
+        "releaseDate": "2024-05-13",
+        "isSota": true,
+        "p50Minutes": 6.99,
+        "p50CiLow": 4,
+        "p50CiHigh": 12.91,
+        "p80Minutes": 1.27,
+        "averageScore": 0.338
+      },
+      {
+        "id": "claude_3_5_sonnet_20240620_inspect",
+        "name": "Claude 3.5 Sonnet",
+        "releaseDate": "2024-06-20",
+        "isSota": true,
+        "p50Minutes": 11.4,
+        "p50CiLow": 5.49,
+        "p50CiHigh": 22.38,
+        "p80Minutes": 1.67,
+        "averageScore": 0.402
+      },
+      {
+        "id": "o1_preview",
+        "name": "o1 Preview",
+        "releaseDate": "2024-09-12",
+        "isSota": true,
+        "p50Minutes": 20.33,
+        "p50CiLow": 11.72,
+        "p50CiHigh": 33.38,
+        "p80Minutes": 4.42,
+        "averageScore": 0.451
+      },
+      {
+        "id": "claude_3_5_sonnet_20241022_inspect",
+        "name": "Claude 3.5 Sonnet",
+        "releaseDate": "2024-10-22",
+        "isSota": true,
+        "p50Minutes": 20.52,
+        "p50CiLow": 10.14,
+        "p50CiHigh": 40.82,
+        "p80Minutes": 2.6,
+        "averageScore": 0.452
+      },
+      {
+        "id": "o1_inspect",
+        "name": "o1",
+        "releaseDate": "2024-12-05",
+        "isSota": true,
+        "p50Minutes": 38.83,
+        "p50CiLow": 21.16,
+        "p50CiHigh": 64.95,
+        "p80Minutes": 7.09,
+        "averageScore": 0.511
+      },
+      {
+        "id": "claude_3_7_sonnet_inspect",
+        "name": "Claude 3.7 Sonnet",
+        "releaseDate": "2025-02-24",
+        "isSota": true,
+        "p50Minutes": 60.39,
+        "p50CiLow": 33.01,
+        "p50CiHigh": 104.23,
+        "p80Minutes": 12.09,
+        "averageScore": 0.558
+      },
+      {
+        "id": "o3_inspect",
+        "name": "o3",
+        "releaseDate": "2025-04-16",
+        "isSota": true,
+        "p50Minutes": 119.73,
+        "p50CiLow": 74.62,
+        "p50CiHigh": 190.94,
+        "p80Minutes": 29.98,
+        "averageScore": 0.636
+      },
+      {
+        "id": "gpt_5_2025_08_07_inspect",
+        "name": "GPT-5 2025 08 07",
+        "releaseDate": "2025-08-07",
+        "isSota": true,
+        "p50Minutes": 203.01,
+        "p50CiLow": 112.64,
+        "p50CiHigh": 405.55,
+        "p80Minutes": 38.31,
+        "averageScore": 0.694
+      },
+      {
+        "id": "gemini_3_pro",
+        "name": "Gemini 3 pro",
+        "releaseDate": "2025-11-18",
+        "isSota": true,
+        "p50Minutes": 224.33,
+        "p50CiLow": 139.57,
+        "p50CiHigh": 379.24,
+        "p80Minutes": 54.14,
+        "averageScore": 0.71
+      },
+      {
+        "id": "claude_opus_4_5_inspect",
+        "name": "Claude Opus 4.5",
+        "releaseDate": "2025-11-24",
+        "isSota": true,
+        "p50Minutes": 292.99,
+        "p50CiLow": 161.72,
+        "p50CiHigh": 623.7,
+        "p80Minutes": 49.43,
+        "averageScore": 0.73
+      },
+      {
+        "id": "gpt_5_2",
+        "name": "GPT-5.2",
+        "releaseDate": "2025-12-11",
+        "isSota": true,
+        "p50Minutes": 352.25,
+        "p50CiLow": 198.07,
+        "p50CiHigh": 815.18,
+        "p80Minutes": 66,
+        "averageScore": 0.753
+      },
+      {
+        "id": "claude_opus_4_6_inspect",
+        "name": "Claude Opus 4.6",
+        "releaseDate": "2026-02-05",
+        "isSota": true,
+        "p50Minutes": 718.81,
+        "p50CiLow": 316.69,
+        "p50CiHigh": 3633.79,
+        "p80Minutes": 69.87,
+        "averageScore": 0.789
+      },
+      {
+        "id": "claude_mythos_preview_early_inspect",
+        "name": "Claude Mythos Preview",
+        "releaseDate": "2026-04-07",
+        "isSota": true,
+        "p50Minutes": 1044.78,
+        "p50CiLow": 508.88,
+        "p50CiHigh": 3304.26,
+        "p80Minutes": 185.91,
+        "averageScore": 0.852
+      }
+    ],
+    "allModels": [
+      {
+        "id": "gpt2",
+        "name": "gpt2",
+        "releaseDate": "2019-02-14",
+        "isSota": true,
+        "p50Minutes": 0.05,
+        "p50CiLow": 0.01,
+        "p50CiHigh": 0.14,
+        "p80Minutes": 0.01,
+        "averageScore": 0.101
+      },
+      {
+        "id": "davinci_002",
+        "name": "davinci 002",
+        "releaseDate": "2020-05-28",
+        "isSota": true,
+        "p50Minutes": 0.14,
+        "p50CiLow": 0.09,
+        "p50CiHigh": 0.22,
+        "p80Minutes": 0.06,
+        "averageScore": 0.162
+      },
+      {
+        "id": "gpt_3_5_turbo_instruct",
+        "name": "GPT-3.5 turbo instruct",
+        "releaseDate": "2022-03-15",
+        "isSota": true,
+        "p50Minutes": 0.6,
+        "p50CiLow": 0.26,
+        "p50CiHigh": 1.12,
+        "p80Minutes": 0.26,
+        "averageScore": 0.215
+      },
+      {
+        "id": "gpt_4",
+        "name": "GPT-4",
+        "releaseDate": "2023-03-14",
+        "isSota": true,
+        "p50Minutes": 3.99,
+        "p50CiLow": 1.93,
+        "p50CiHigh": 8,
+        "p80Minutes": 0.89,
+        "averageScore": 0.293
+      },
+      {
+        "id": "gpt_4_1106_inspect",
+        "name": "GPT-4 1106",
+        "releaseDate": "2023-11-06",
+        "isSota": true,
+        "p50Minutes": 4.04,
+        "p50CiLow": 1.87,
+        "p50CiHigh": 8.44,
+        "p80Minutes": 0.78,
+        "averageScore": 0.289
+      },
+      {
+        "id": "claude_3_opus_inspect",
+        "name": "Claude 3 Opus",
+        "releaseDate": "2024-03-04",
+        "isSota": false,
+        "p50Minutes": 3.95,
+        "p50CiLow": 1.71,
+        "p50CiHigh": 8.76,
+        "p80Minutes": 0.64,
+        "averageScore": 0.295
+      },
+      {
+        "id": "gpt_4_turbo_inspect",
+        "name": "GPT-4 turbo",
+        "releaseDate": "2024-04-09",
+        "isSota": false,
+        "p50Minutes": 3.73,
+        "p50CiLow": 1.98,
+        "p50CiHigh": 6.74,
+        "p80Minutes": 0.93,
+        "averageScore": 0.272
+      },
+      {
+        "id": "gpt_4o_inspect",
+        "name": "GPT-4o",
+        "releaseDate": "2024-05-13",
+        "isSota": true,
+        "p50Minutes": 6.99,
+        "p50CiLow": 4,
+        "p50CiHigh": 12.91,
+        "p80Minutes": 1.27,
+        "averageScore": 0.338
+      },
+      {
+        "id": "claude_3_5_sonnet_20240620_inspect",
+        "name": "Claude 3.5 Sonnet",
+        "releaseDate": "2024-06-20",
+        "isSota": true,
+        "p50Minutes": 11.4,
+        "p50CiLow": 5.49,
+        "p50CiHigh": 22.38,
+        "p80Minutes": 1.67,
+        "averageScore": 0.402
+      },
+      {
+        "id": "o1_preview",
+        "name": "o1 Preview",
+        "releaseDate": "2024-09-12",
+        "isSota": true,
+        "p50Minutes": 20.33,
+        "p50CiLow": 11.72,
+        "p50CiHigh": 33.38,
+        "p80Minutes": 4.42,
+        "averageScore": 0.451
+      },
+      {
+        "id": "claude_3_5_sonnet_20241022_inspect",
+        "name": "Claude 3.5 Sonnet",
+        "releaseDate": "2024-10-22",
+        "isSota": true,
+        "p50Minutes": 20.52,
+        "p50CiLow": 10.14,
+        "p50CiHigh": 40.82,
+        "p80Minutes": 2.6,
+        "averageScore": 0.452
+      },
+      {
+        "id": "o1_inspect",
+        "name": "o1",
+        "releaseDate": "2024-12-05",
+        "isSota": true,
+        "p50Minutes": 38.83,
+        "p50CiLow": 21.16,
+        "p50CiHigh": 64.95,
+        "p80Minutes": 7.09,
+        "averageScore": 0.511
+      },
+      {
+        "id": "claude_3_7_sonnet_inspect",
+        "name": "Claude 3.7 Sonnet",
+        "releaseDate": "2025-02-24",
+        "isSota": true,
+        "p50Minutes": 60.39,
+        "p50CiLow": 33.01,
+        "p50CiHigh": 104.23,
+        "p80Minutes": 12.09,
+        "averageScore": 0.558
+      },
+      {
+        "id": "o3_inspect",
+        "name": "o3",
+        "releaseDate": "2025-04-16",
+        "isSota": true,
+        "p50Minutes": 119.73,
+        "p50CiLow": 74.62,
+        "p50CiHigh": 190.94,
+        "p80Minutes": 29.98,
+        "averageScore": 0.636
+      },
+      {
+        "id": "claude_4_opus_inspect",
+        "name": "Claude 4 Opus",
+        "releaseDate": "2025-05-22",
+        "isSota": false,
+        "p50Minutes": 100.37,
+        "p50CiLow": 59.99,
+        "p50CiHigh": 163.45,
+        "p80Minutes": 20.43,
+        "averageScore": 0.615
+      },
+      {
+        "id": "claude_4_1_opus_inspect",
+        "name": "Claude 4.1 Opus",
+        "releaseDate": "2025-08-05",
+        "isSota": false,
+        "p50Minutes": 100.47,
+        "p50CiLow": 59.27,
+        "p50CiHigh": 159.45,
+        "p80Minutes": 23.46,
+        "averageScore": 0.616
+      },
+      {
+        "id": "gpt_5_2025_08_07_inspect",
+        "name": "GPT-5 2025 08 07",
+        "releaseDate": "2025-08-07",
+        "isSota": true,
+        "p50Minutes": 203.01,
+        "p50CiLow": 112.64,
+        "p50CiHigh": 405.55,
+        "p80Minutes": 38.31,
+        "averageScore": 0.694
+      },
+      {
+        "id": "gemini_3_pro",
+        "name": "Gemini 3 pro",
+        "releaseDate": "2025-11-18",
+        "isSota": true,
+        "p50Minutes": 224.33,
+        "p50CiLow": 139.57,
+        "p50CiHigh": 379.24,
+        "p80Minutes": 54.14,
+        "averageScore": 0.71
+      },
+      {
+        "id": "gpt_5_1_codex_max_inspect",
+        "name": "GPT-5.1 codex max",
+        "releaseDate": "2025-11-19",
+        "isSota": false,
+        "p50Minutes": 223.71,
+        "p50CiLow": 134.31,
+        "p50CiHigh": 396.21,
+        "p80Minutes": 50.63,
+        "averageScore": 0.708
+      },
+      {
+        "id": "claude_opus_4_5_inspect",
+        "name": "Claude Opus 4.5",
+        "releaseDate": "2025-11-24",
+        "isSota": true,
+        "p50Minutes": 292.99,
+        "p50CiLow": 161.72,
+        "p50CiHigh": 623.7,
+        "p80Minutes": 49.43,
+        "averageScore": 0.73
+      },
+      {
+        "id": "gpt_5_2",
+        "name": "GPT-5.2",
+        "releaseDate": "2025-12-11",
+        "isSota": true,
+        "p50Minutes": 352.25,
+        "p50CiLow": 198.07,
+        "p50CiHigh": 815.18,
+        "p80Minutes": 66,
+        "averageScore": 0.753
+      },
+      {
+        "id": "claude_opus_4_6_inspect",
+        "name": "Claude Opus 4.6",
+        "releaseDate": "2026-02-05",
+        "isSota": true,
+        "p50Minutes": 718.81,
+        "p50CiLow": 316.69,
+        "p50CiHigh": 3633.79,
+        "p80Minutes": 69.87,
+        "averageScore": 0.789
+      },
+      {
+        "id": "gpt_5_3_codex",
+        "name": "GPT-5.3 codex",
+        "releaseDate": "2026-02-05",
+        "isSota": false,
+        "p50Minutes": 349.53,
+        "p50CiLow": 194.91,
+        "p50CiHigh": 816.35,
+        "p80Minutes": 54.74,
+        "averageScore": 0.745
+      },
+      {
+        "id": "gemini_3_1_pro",
+        "name": "Gemini 3.1 pro",
+        "releaseDate": "2026-02-19",
+        "isSota": false,
+        "p50Minutes": 384.15,
+        "p50CiLow": 233.5,
+        "p50CiHigh": 694.75,
+        "p80Minutes": 89.8,
+        "averageScore": 0.77
+      },
+      {
+        "id": "gpt_5_4",
+        "name": "GPT-5.4",
+        "releaseDate": "2026-03-05",
+        "isSota": false,
+        "p50Minutes": 341.74,
+        "p50CiLow": 186.58,
+        "p50CiHigh": 768.78,
+        "p80Minutes": 53.88,
+        "averageScore": 0.743
+      },
+      {
+        "id": "claude_mythos_preview_early_inspect",
+        "name": "Claude Mythos Preview",
+        "releaseDate": "2026-04-07",
+        "isSota": true,
+        "p50Minutes": 1044.78,
+        "p50CiLow": 508.88,
+        "p50CiHigh": 3304.26,
+        "p80Minutes": 185.91,
+        "averageScore": 0.852
+      }
+    ]
+  },
+  "productivity": {
+    "latestDate": "2026-07-01",
+    "latestIndex": 122.32,
+    "latestYoyPct": 2.39,
+    "latestQoqAnnPct": 4.91,
+    "threeYrAnnPct": 2.72,
+    "preAiAvgYoyPct": 1.26,
+    "series": [
+      {
+        "date": "2016-10-01",
+        "value": 99.27,
+        "yoyPct": 1.52
+      },
+      {
+        "date": "2017-01-01",
+        "value": 99.43,
+        "yoyPct": 1.25
+      },
+      {
+        "date": "2017-04-01",
+        "value": 99.48,
+        "yoyPct": 1.24
+      },
+      {
+        "date": "2017-07-01",
+        "value": 100.29,
+        "yoyPct": 1.71
+      },
+      {
+        "date": "2017-10-01",
+        "value": 101.03,
+        "yoyPct": 1.77
+      },
+      {
+        "date": "2018-01-01",
+        "value": 101.36,
+        "yoyPct": 1.94
+      },
+      {
+        "date": "2018-04-01",
+        "value": 101.37,
+        "yoyPct": 1.9
+      },
+      {
+        "date": "2018-07-01",
+        "value": 101.67,
+        "yoyPct": 1.37
+      },
+      {
+        "date": "2018-10-01",
+        "value": 101.49,
+        "yoyPct": 0.45
+      },
+      {
+        "date": "2019-01-01",
+        "value": 102.34,
+        "yoyPct": 0.97
+      },
+      {
+        "date": "2019-04-01",
+        "value": 102.97,
+        "yoyPct": 1.58
+      },
+      {
+        "date": "2019-07-01",
+        "value": 104.13,
+        "yoyPct": 2.42
+      },
+      {
+        "date": "2019-10-01",
+        "value": 105.1,
+        "yoyPct": 3.56
+      },
+      {
+        "date": "2020-01-01",
+        "value": 104.68,
+        "yoyPct": 2.29
+      },
+      {
+        "date": "2020-04-01",
+        "value": 109.77,
+        "yoyPct": 6.6
+      },
+      {
+        "date": "2020-07-01",
+        "value": 111.49,
+        "yoyPct": 7.07
+      },
+      {
+        "date": "2020-10-01",
+        "value": 110.6,
+        "yoyPct": 5.23
+      },
+      {
+        "date": "2021-01-01",
+        "value": 111.64,
+        "yoyPct": 6.65
+      },
+      {
+        "date": "2021-04-01",
+        "value": 111.93,
+        "yoyPct": 1.96
+      },
+      {
+        "date": "2021-07-01",
+        "value": 111.21,
+        "yoyPct": -0.25
+      },
+      {
+        "date": "2021-10-01",
+        "value": 111.8,
+        "yoyPct": 1.08
+      },
+      {
+        "date": "2022-01-01",
+        "value": 110.41,
+        "yoyPct": -1.1
+      },
+      {
+        "date": "2022-04-01",
+        "value": 109.59,
+        "yoyPct": -2.09
+      },
+      {
+        "date": "2022-07-01",
+        "value": 109.59,
+        "yoyPct": -1.46
+      },
+      {
+        "date": "2022-10-01",
+        "value": 110.22,
+        "yoyPct": -1.41
+      },
+      {
+        "date": "2023-01-01",
+        "value": 110.59,
+        "yoyPct": 0.17
+      },
+      {
+        "date": "2023-04-01",
+        "value": 111.53,
+        "yoyPct": 1.77
+      },
+      {
+        "date": "2023-07-01",
+        "value": 112.86,
+        "yoyPct": 2.98
+      },
+      {
+        "date": "2023-10-01",
+        "value": 114.04,
+        "yoyPct": 3.46
+      },
+      {
+        "date": "2024-01-01",
+        "value": 114.37,
+        "yoyPct": 3.41
+      },
+      {
+        "date": "2024-04-01",
+        "value": 115.38,
+        "yoyPct": 3.45
+      },
+      {
+        "date": "2024-07-01",
+        "value": 116.37,
+        "yoyPct": 3.11
+      },
+      {
+        "date": "2024-10-01",
+        "value": 116.98,
+        "yoyPct": 2.58
+      },
+      {
+        "date": "2025-01-01",
+        "value": 116.96,
+        "yoyPct": 2.27
+      },
+      {
+        "date": "2025-04-01",
+        "value": 118.16,
+        "yoyPct": 2.41
+      },
+      {
+        "date": "2025-07-01",
+        "value": 119.46,
+        "yoyPct": 2.66
+      },
+      {
+        "date": "2025-10-01",
+        "value": 119.82,
+        "yoyPct": 2.43
+      },
+      {
+        "date": "2026-01-01",
+        "value": 120.24,
+        "yoyPct": 2.81
+      },
+      {
+        "date": "2026-04-01",
+        "value": 120.86,
+        "yoyPct": 2.29
+      },
+      {
+        "date": "2026-07-01",
+        "value": 122.32,
+        "yoyPct": 2.39
+      }
+    ]
+  },
+  "labor": {
+    "unemploymentRate": {
+      "date": "2026-11-01",
+      "value": 4,
+      "yoyDiffPp": -0.5
+    },
+    "youthUnemploymentRate": {
+      "date": "2026-11-01",
+      "value": 7.7,
+      "yoyDiffPp": -0.6
+    },
+    "infoSectorJobsK": {
+      "date": "2026-11-01",
+      "value": 2739,
+      "yoyDeltaK": -109,
+      "yoyPct": -3.8,
+      "series": [
+        {
+          "date": "2022-12-01",
+          "value": 3092
+        },
+        {
+          "date": "2023-01-01",
+          "value": 3061
+        },
+        {
+          "date": "2023-02-01",
+          "value": 3048
+        },
+        {
+          "date": "2023-03-01",
+          "value": 3049
+        },
+        {
+          "date": "2023-04-01",
+          "value": 3043
+        },
+        {
+          "date": "2023-05-01",
+          "value": 3034
+        },
+        {
+          "date": "2023-06-01",
+          "value": 3021
+        },
+        {
+          "date": "2023-07-01",
+          "value": 3001
+        },
+        {
+          "date": "2023-08-01",
+          "value": 2981
+        },
+        {
+          "date": "2023-09-01",
+          "value": 2975
+        },
+        {
+          "date": "2023-10-01",
+          "value": 2951
+        },
+        {
+          "date": "2023-11-01",
+          "value": 2962
+        },
+        {
+          "date": "2023-12-01",
+          "value": 2963
+        },
+        {
+          "date": "2024-01-01",
+          "value": 2963
+        },
+        {
+          "date": "2024-02-01",
+          "value": 2958
+        },
+        {
+          "date": "2024-03-01",
+          "value": 2951
+        },
+        {
+          "date": "2024-04-01",
+          "value": 2940
+        },
+        {
+          "date": "2024-05-01",
+          "value": 2930
+        },
+        {
+          "date": "2024-06-01",
+          "value": 2930
+        },
+        {
+          "date": "2024-07-01",
+          "value": 2917
+        },
+        {
+          "date": "2024-08-01",
+          "value": 2909
+        },
+        {
+          "date": "2024-09-01",
+          "value": 2903
+        },
+        {
+          "date": "2024-10-01",
+          "value": 2887
+        },
+        {
+          "date": "2024-11-01",
+          "value": 2885
+        },
+        {
+          "date": "2024-12-01",
+          "value": 2895
+        },
+        {
+          "date": "2025-01-01",
+          "value": 2877
+        },
+        {
+          "date": "2025-02-01",
+          "value": 2876
+        },
+        {
+          "date": "2025-03-01",
+          "value": 2867
+        },
+        {
+          "date": "2025-04-01",
+          "value": 2865
+        },
+        {
+          "date": "2025-05-01",
+          "value": 2864
+        },
+        {
+          "date": "2025-06-01",
+          "value": 2863
+        },
+        {
+          "date": "2025-07-01",
+          "value": 2861
+        },
+        {
+          "date": "2025-08-01",
+          "value": 2860
+        },
+        {
+          "date": "2025-09-01",
+          "value": 2859
+        },
+        {
+          "date": "2025-10-01",
+          "value": 2853
+        },
+        {
+          "date": "2025-11-01",
+          "value": 2848
+        },
+        {
+          "date": "2025-12-01",
+          "value": 2842
+        },
+        {
+          "date": "2026-01-01",
+          "value": 2815
+        },
+        {
+          "date": "2026-02-01",
+          "value": 2792
+        },
+        {
+          "date": "2026-03-01",
+          "value": 2793
+        },
+        {
+          "date": "2026-04-01",
+          "value": 2787
+        },
+        {
+          "date": "2026-05-01",
+          "value": 2782
+        },
+        {
+          "date": "2026-06-01",
+          "value": 2763
+        },
+        {
+          "date": "2026-07-01",
+          "value": 2767
+        },
+        {
+          "date": "2026-08-01",
+          "value": 2746
+        },
+        {
+          "date": "2026-09-01",
+          "value": 2736
+        },
+        {
+          "date": "2026-10-01",
+          "value": 2738
+        },
+        {
+          "date": "2026-11-01",
+          "value": 2739
+        }
+      ]
+    },
+    "profTechJobsK": {
+      "date": "2026-11-01",
+      "value": 10894,
+      "yoyDeltaK": 104,
+      "yoyPct": 1
+    },
+    "jobOpeningsM": {
+      "date": "2026-10-01",
+      "value": 7.74,
+      "yoyPct": 7.9
+    },
+    "initialClaimsK": {
+      "date": "2026-12-05",
+      "value": 193
+    }
+  },
+  "banking": {
+    "cash": {
+      "latestDate": "2026-12-09",
+      "latestLevelB": 2518.55,
+      "recent1wDeltaB": 2.7,
+      "recent4wDeltaB": 25.18,
+      "recent4wPct": 1.01,
+      "seasonalMean4wPct": 0.38,
+      "seasonalStd4wPct": 0.2,
+      "zScore": 3.22,
+      "series58w": [
+        {
+          "date": "2025-11-05",
+          "value": 2419.9
+        },
+        {
+          "date": "2025-11-12",
+          "value": 2422.54
+        },
+        {
+          "date": "2025-11-19",
+          "value": 2422.33
+        },
+        {
+          "date": "2025-11-26",
+          "value": 2422.73
+        },
+        {
+          "date": "2025-12-03",
+          "value": 2427.78
+        },
+        {
+          "date": "2025-12-10",
+          "value": 2426.91
+        },
+        {
+          "date": "2025-12-17",
+          "value": 2426.05
+        },
+        {
+          "date": "2025-12-24",
+          "value": 2433.35
+        },
+        {
+          "date": "2025-12-31",
+          "value": 2442.23
+        },
+        {
+          "date": "2026-01-07",
+          "value": 2444.49
+        },
+        {
+          "date": "2026-01-14",
+          "value": 2436.15
+        },
+        {
+          "date": "2026-01-21",
+          "value": 2431.62
+        },
+        {
+          "date": "2026-01-28",
+          "value": 2429.11
+        },
+        {
+          "date": "2026-02-04",
+          "value": 2430.1
+        },
+        {
+          "date": "2026-02-11",
+          "value": 2430.47
+        },
+        {
+          "date": "2026-02-18",
+          "value": 2430.9
+        },
+        {
+          "date": "2026-02-25",
+          "value": 2431
+        },
+        {
+          "date": "2026-03-04",
+          "value": 2435.1
+        },
+        {
+          "date": "2026-03-11",
+          "value": 2440
+        },
+        {
+          "date": "2026-03-18",
+          "value": 2442.41
+        },
+        {
+          "date": "2026-03-25",
+          "value": 2445.03
+        },
+        {
+          "date": "2026-04-01",
+          "value": 2448.22
+        },
+        {
+          "date": "2026-04-08",
+          "value": 2451.5
+        },
+        {
+          "date": "2026-04-15",
+          "value": 2452.2
+        },
+        {
+          "date": "2026-04-22",
+          "value": 2452.53
+        },
+        {
+          "date": "2026-04-29",
+          "value": 2453.49
+        },
+        {
+          "date": "2026-05-06",
+          "value": 2455.8
+        },
+        {
+          "date": "2026-05-13",
+          "value": 2457.51
+        },
+        {
+          "date": "2026-05-20",
+          "value": 2458.98
+        },
+        {
+          "date": "2026-05-27",
+          "value": 2464.26
+        },
+        {
+          "date": "2026-06-03",
+          "value": 2465.74
+        },
+        {
+          "date": "2026-06-10",
+          "value": 2466.71
+        },
+        {
+          "date": "2026-06-17",
+          "value": 2468.08
+        },
+        {
+          "date": "2026-06-24",
+          "value": 2472.18
+        },
+        {
+          "date": "2026-07-01",
+          "value": 2472.79
+        },
+        {
+          "date": "2026-07-08",
+          "value": 2474.85
+        },
+        {
+          "date": "2026-07-15",
+          "value": 2472.46
+        },
+        {
+          "date": "2026-07-22",
+          "value": 2470.9
+        },
+        {
+          "date": "2026-07-29",
+          "value": 2470.97
+        },
+        {
+          "date": "2026-08-05",
+          "value": 2473.06
+        },
+        {
+          "date": "2026-08-12",
+          "value": 2474.89
+        },
+        {
+          "date": "2026-08-19",
+          "value": 2475.1
+        },
+        {
+          "date": "2026-08-26",
+          "value": 2476.14
+        },
+        {
+          "date": "2026-09-02",
+          "value": 2479.54
+        },
+        {
+          "date": "2026-09-09",
+          "value": 2485.03
+        },
+        {
+          "date": "2026-09-16",
+          "value": 2484.22
+        },
+        {
+          "date": "2026-09-23",
+          "value": 2482.2
+        },
+        {
+          "date": "2026-09-30",
+          "value": 2482.01
+        },
+        {
+          "date": "2026-10-07",
+          "value": 2483.82
+        },
+        {
+          "date": "2026-10-14",
+          "value": 2488.26
+        },
+        {
+          "date": "2026-10-21",
+          "value": 2486.26
+        },
+        {
+          "date": "2026-10-28",
+          "value": 2484.5
+        },
+        {
+          "date": "2026-11-04",
+          "value": 2487.86
+        },
+        {
+          "date": "2026-11-11",
+          "value": 2493.37
+        },
+        {
+          "date": "2026-11-18",
+          "value": 2496.86
+        },
+        {
+          "date": "2026-11-25",
+          "value": 2503.65
+        },
+        {
+          "date": "2026-12-02",
+          "value": 2515.85
+        },
+        {
+          "date": "2026-12-09",
+          "value": 2518.55
+        }
+      ]
+    },
+    "allBankDepositsB": 19929.2,
+    "allBankDepositsDate": "2026-12-02",
+    "smallBankDepositsB": 5715.8,
+    "smallBankDepositsDate": "2026-12-02",
+    "smallBankDeposits4wPct": 0.15,
+    "discountWindowB": 8.86,
+    "discountWindowDate": "2026-12-09"
+  },
+  "markets": [
+    {
+      "symbol": "KRE",
+      "label": "Regional Banks ETF",
+      "price": 60.54,
+      "date": "2026-12-16",
+      "chg1dPct": 0.5,
+      "chg30dPct": -16.14
+    },
+    {
+      "symbol": "^VIX",
+      "label": "Volatility Index",
+      "price": 23.77,
+      "date": "2026-12-16",
+      "chg1dPct": -6.42,
+      "chg30dPct": -6.64
+    },
+    {
+      "symbol": "NVDA",
+      "label": "NVIDIA",
+      "price": 123.28,
+      "date": "2026-12-16",
+      "chg1dPct": 3.41,
+      "chg30dPct": -21.05
+    },
+    {
+      "symbol": "SOXX",
+      "label": "Semiconductors ETF",
+      "price": 136.84,
+      "date": "2026-12-16",
+      "chg1dPct": 6.57,
+      "chg30dPct": -3.1
+    },
+    {
+      "symbol": "ANT",
+      "label": "Anthropic",
+      "price": 131.4,
+      "date": "2026-12-16",
+      "chg1dPct": 1.69,
+      "chg30dPct": 35.23
+    },
+    {
+      "symbol": "GC=F",
+      "label": "Gold Futures",
+      "price": 3676.5,
+      "date": "2026-12-16",
+      "chg1dPct": -1.65,
+      "chg30dPct": -4.58
+    }
+  ],
+  "polymarket": [
+    {
+      "slug": "ai-bubble-burst-by",
+      "label": "AI bubble burst in 2026?",
+      "question": "AI bubble burst in 2026?",
+      "probPct": 100,
+      "volumeUsd": 5028060,
+      "resolved": true,
+      "url": "https://polymarket.com/event/ai-bubble-burst-by"
+    },
+    {
+      "slug": "us-bank-failure-byptptpt-20261128",
+      "label": "US bank failure by Jan 31, 2027",
+      "question": "US bank failure by January 31, 2027?",
+      "probPct": 31,
+      "volumeUsd": 2057,
+      "resolved": false,
+      "url": "https://polymarket.com/event/us-bank-failure-byptptpt-20261128"
+    },
+    {
+      "slug": "cisa-issues-emergency-directive-byptptpt",
+      "label": "CISA emergency directive by Mar 2027",
+      "question": "CISA emergency directive issued by March 31, 2027?",
+      "probPct": 65.5,
+      "volumeUsd": 1191,
+      "resolved": false,
+      "url": "https://polymarket.com/event/cisa-issues-emergency-directive-byptptpt"
+    },
+    {
+      "slug": "us-recession-by-end-of-2027-20260807185409760",
+      "label": "US recession by end of 2027",
+      "question": "US recession by end of 2027?",
+      "probPct": 36,
+      "volumeUsd": 73925,
+      "resolved": false,
+      "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760"
+    }
+  ],
+  "attention": {
+    "wiki": [
+      {
+        "article": "Bank_run",
+        "label": "Bank run",
+        "latestViews": 441,
+        "baselineAvgViews": 364,
+        "surgeRatio": 1.17
+      },
+      {
+        "article": "Cyberattack",
+        "label": "Cyberattack",
+        "latestViews": 552,
+        "baselineAvgViews": 378,
+        "surgeRatio": 1.21
+      },
+      {
+        "article": "Post-quantum_cryptography",
+        "label": "Post-quantum cryptography",
+        "latestViews": 2477,
+        "baselineAvgViews": 5392,
+        "surgeRatio": 0.45
+      },
+      {
+        "article": "Technological_unemployment",
+        "label": "Technological unemployment",
+        "latestViews": 161,
+        "baselineAvgViews": 139,
+        "surgeRatio": 1.01
+      }
+    ],
+    "newsVelocity": [
+      {
+        "topic": "cash-panic",
+        "last24h": 26,
+        "total7d": 57,
+        "acceleration": 5.03
+      },
+      {
+        "topic": "ai-cyber-capabilities",
+        "last24h": 23,
+        "total7d": 100,
+        "acceleration": 1.79
+      },
+      {
+        "topic": "ai-labor-productivity",
+        "last24h": 16,
+        "total7d": 100,
+        "acceleration": 1.14
+      }
+    ]
+  }
+}
