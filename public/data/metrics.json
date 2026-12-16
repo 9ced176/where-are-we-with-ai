@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T22:47:42.539Z",
+  "generatedAt": "2026-12-16T22:52:11.859Z",
   "metr": {
     "sourceUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
     "benchmarkName": "METR-Horizon-v1.1",
@@ -1271,7 +1271,7 @@
       "slug": "cisa-issues-emergency-directive-byptptpt",
       "label": "CISA emergency directive by Mar 2027",
       "question": "CISA emergency directive issued by March 31, 2027?",
-      "probPct": 65.5,
+      "probPct": 66,
       "volumeUsd": 1191,
       "resolved": false,
       "url": "https://polymarket.com/event/cisa-issues-emergency-directive-byptptpt"
@@ -1280,8 +1280,8 @@
       "slug": "us-recession-by-end-of-2027-20260807185409760",
       "label": "US recession by end of 2027",
       "question": "US recession by end of 2027?",
-      "probPct": 36,
-      "volumeUsd": 73925,
+      "probPct": 35.5,
+      "volumeUsd": 74225,
       "resolved": false,
       "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760"
     }
@@ -1321,8 +1321,8 @@
       {
         "topic": "cash-panic",
         "last24h": 26,
-        "total7d": 57,
-        "acceleration": 5.03
+        "total7d": 56,
+        "acceleration": 5.2
       },
       {
         "topic": "ai-cyber-capabilities",
@@ -1332,9 +1332,9 @@
       },
       {
         "topic": "ai-labor-productivity",
-        "last24h": 16,
+        "last24h": 14,
         "total7d": 100,
-        "acceleration": 1.14
+        "acceleration": 0.98
       }
     ]
   }
