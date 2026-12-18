@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:00:25.755Z",
+  "generatedAt": "2026-12-18T18:40:40.586Z",
   "metr": {
     "sourceUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
     "benchmarkName": "METR-Horizon-v1.1",
@@ -1202,50 +1202,50 @@
     {
       "symbol": "KRE",
       "label": "Regional Banks ETF",
-      "price": 61.92,
+      "price": 61.61,
       "date": "2026-12-18",
-      "chg1dPct": 0.96,
-      "chg30dPct": -12.2
+      "chg1dPct": 0.46,
+      "chg30dPct": -12.63
     },
     {
       "symbol": "^VIX",
       "label": "Volatility Index",
-      "price": 18.04,
+      "price": 18.13,
       "date": "2026-12-18",
-      "chg1dPct": -11.48,
-      "chg30dPct": -36.57
+      "chg1dPct": -11.04,
+      "chg30dPct": -36.25
     },
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 138.3,
+      "price": 138.91,
       "date": "2026-12-18",
-      "chg1dPct": 0.38,
-      "chg30dPct": -8.39
+      "chg1dPct": 0.83,
+      "chg30dPct": -7.98
     },
     {
       "symbol": "SOXX",
       "label": "Semiconductors ETF",
-      "price": 147.67,
+      "price": 148.1,
       "date": "2026-12-18",
-      "chg1dPct": -0.75,
-      "chg30dPct": 4.1
+      "chg1dPct": -0.46,
+      "chg30dPct": 4.41
     },
     {
       "symbol": "ANT",
       "label": "Anthropic",
-      "price": 143.84,
+      "price": 145.01,
       "date": "2026-12-18",
-      "chg1dPct": 4.61,
-      "chg30dPct": 48.03
+      "chg1dPct": 5.46,
+      "chg30dPct": 49.23
     },
     {
       "symbol": "GC=F",
       "label": "Gold Futures",
-      "price": 3666.3,
+      "price": 3679,
       "date": "2026-12-18",
-      "chg1dPct": -1.83,
-      "chg30dPct": -2.02
+      "chg1dPct": -1.49,
+      "chg30dPct": -1.68
     }
   ],
   "polymarket": [
@@ -1271,7 +1271,7 @@
       "slug": "cisa-issues-emergency-directive-byptptpt",
       "label": "CISA emergency directive by Mar 2027",
       "question": "CISA emergency directive issued by March 31, 2027?",
-      "probPct": 60.5,
+      "probPct": 60,
       "volumeUsd": 1191,
       "resolved": false,
       "url": "https://polymarket.com/event/cisa-issues-emergency-directive-byptptpt"
@@ -1320,15 +1320,15 @@
     "newsVelocity": [
       {
         "topic": "cash-panic",
-        "last24h": 12,
-        "total7d": 60,
-        "acceleration": 1.5
+        "last24h": 8,
+        "total7d": 59,
+        "acceleration": 0.94
       },
       {
         "topic": "ai-cyber-capabilities",
-        "last24h": 10,
+        "last24h": 9,
         "total7d": 100,
-        "acceleration": 0.67
+        "acceleration": 0.59
       },
       {
         "topic": "ai-labor-productivity",
