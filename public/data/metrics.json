@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:00:22.576Z",
+  "generatedAt": "2026-12-25T01:47:02.541Z",
   "metr": {
     "sourceUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
     "benchmarkName": "METR-Horizon-v1.1",
@@ -1202,50 +1202,50 @@
     {
       "symbol": "KRE",
       "label": "Regional Banks ETF",
-      "price": 61.52,
-      "date": "2026-12-24",
-      "chg1dPct": 0.84,
-      "chg30dPct": -11.81
+      "price": 61.01,
+      "date": "2026-12-23",
+      "chg1dPct": 0.66,
+      "chg30dPct": -12.27
     },
     {
       "symbol": "^VIX",
       "label": "Volatility Index",
-      "price": 15.07,
+      "price": 14.82,
       "date": "2026-12-24",
-      "chg1dPct": -3.89,
-      "chg30dPct": -46.73
+      "chg1dPct": -5.48,
+      "chg30dPct": -47.61
     },
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 141.83,
-      "date": "2026-12-24",
-      "chg1dPct": 0.72,
-      "chg30dPct": -8.72
+      "price": 140.81,
+      "date": "2026-12-23",
+      "chg1dPct": 4.36,
+      "chg30dPct": -14.69
     },
     {
       "symbol": "SOXX",
       "label": "Semiconductors ETF",
-      "price": 141.76,
-      "date": "2026-12-24",
-      "chg1dPct": -0.96,
-      "chg30dPct": 10.22
+      "price": 143.13,
+      "date": "2026-12-23",
+      "chg1dPct": 1.79,
+      "chg30dPct": 2.08
     },
     {
       "symbol": "ANT",
       "label": "Anthropic",
-      "price": 157.05,
-      "date": "2026-12-24",
-      "chg1dPct": 2.71,
-      "chg30dPct": 91.73
+      "price": 152.91,
+      "date": "2026-12-23",
+      "chg1dPct": 10.92,
+      "chg30dPct": 74.48
     },
     {
       "symbol": "GC=F",
       "label": "Gold Futures",
-      "price": 3642.8,
+      "price": 3646.7,
       "date": "2026-12-24",
-      "chg1dPct": 0.67,
-      "chg30dPct": 2.27
+      "chg1dPct": 0.78,
+      "chg30dPct": 2.38
     }
   ],
   "polymarket": [
@@ -1262,7 +1262,7 @@
       "slug": "us-bank-failure-byptptpt-20261128",
       "label": "US bank failure by Jan 31, 2027",
       "question": "US bank failure by January 31, 2027?",
-      "probPct": 31.5,
+      "probPct": 27.5,
       "volumeUsd": 2439,
       "resolved": false,
       "url": "https://polymarket.com/event/us-bank-failure-byptptpt-20261128"
@@ -1271,7 +1271,7 @@
       "slug": "cisa-issues-emergency-directive-byptptpt",
       "label": "CISA emergency directive by Mar 2027",
       "question": "CISA emergency directive issued by March 31, 2027?",
-      "probPct": 62,
+      "probPct": 69,
       "volumeUsd": 1370,
       "resolved": false,
       "url": "https://polymarket.com/event/cisa-issues-emergency-directive-byptptpt"
@@ -1292,22 +1292,22 @@
         "article": "Bank_run",
         "label": "Bank run",
         "latestViews": 1042,
-        "baselineAvgViews": 383,
-        "surgeRatio": 2.01
+        "baselineAvgViews": 386,
+        "surgeRatio": 1.99
       },
       {
         "article": "Cyberattack",
         "label": "Cyberattack",
         "latestViews": 371,
-        "baselineAvgViews": 355,
-        "surgeRatio": 1.05
+        "baselineAvgViews": 358,
+        "surgeRatio": 1.04
       },
       {
         "article": "Post-quantum_cryptography",
         "label": "Post-quantum cryptography",
         "latestViews": 1439,
-        "baselineAvgViews": 5979,
-        "surgeRatio": 0.25
+        "baselineAvgViews": 6192,
+        "surgeRatio": 0.24
       },
       {
         "article": "Technological_unemployment",
@@ -1320,15 +1320,15 @@
     "newsVelocity": [
       {
         "topic": "cash-panic",
-        "last24h": 13,
-        "total7d": 54,
-        "acceleration": 1.9
+        "last24h": 12,
+        "total7d": 57,
+        "acceleration": 1.6
       },
       {
         "topic": "ai-cyber-capabilities",
-        "last24h": 14,
+        "last24h": 10,
         "total7d": 100,
-        "acceleration": 0.98
+        "acceleration": 0.67
       },
       {
         "topic": "ai-labor-productivity",
