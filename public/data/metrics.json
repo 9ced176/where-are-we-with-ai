@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:00:07.804Z",
+  "generatedAt": "2026-12-25T19:37:13.602Z",
   "metr": {
     "sourceUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
     "benchmarkName": "METR-Horizon-v1.1",
@@ -1262,7 +1262,7 @@
       "slug": "us-bank-failure-byptptpt-20261128",
       "label": "US bank failure by Jan 31, 2027",
       "question": "US bank failure by January 31, 2027?",
-      "probPct": 27.5,
+      "probPct": 27,
       "volumeUsd": 2459,
       "resolved": false,
       "url": "https://polymarket.com/event/us-bank-failure-byptptpt-20261128"
@@ -1271,7 +1271,7 @@
       "slug": "cisa-issues-emergency-directive-byptptpt",
       "label": "CISA emergency directive by Mar 2027",
       "question": "CISA emergency directive issued by March 31, 2027?",
-      "probPct": 68.5,
+      "probPct": 69,
       "volumeUsd": 1370,
       "resolved": false,
       "url": "https://polymarket.com/event/cisa-issues-emergency-directive-byptptpt"
@@ -1320,9 +1320,9 @@
     "newsVelocity": [
       {
         "topic": "cash-panic",
-        "last24h": 11,
-        "total7d": 65,
-        "acceleration": 1.22
+        "last24h": 12,
+        "total7d": 67,
+        "acceleration": 1.31
       },
       {
         "topic": "ai-cyber-capabilities",
