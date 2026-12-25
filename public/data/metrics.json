@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T01:47:02.541Z",
+  "generatedAt": "2026-12-25T18:00:07.804Z",
   "metr": {
     "sourceUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
     "benchmarkName": "METR-Horizon-v1.1",
@@ -1202,10 +1202,10 @@
     {
       "symbol": "KRE",
       "label": "Regional Banks ETF",
-      "price": 61.01,
-      "date": "2026-12-23",
-      "chg1dPct": 0.66,
-      "chg30dPct": -12.27
+      "price": 61.54,
+      "date": "2026-12-24",
+      "chg1dPct": 0.87,
+      "chg30dPct": -11.78
     },
     {
       "symbol": "^VIX",
@@ -1218,26 +1218,26 @@
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 140.81,
-      "date": "2026-12-23",
-      "chg1dPct": 4.36,
-      "chg30dPct": -14.69
+      "price": 141.83,
+      "date": "2026-12-24",
+      "chg1dPct": 0.72,
+      "chg30dPct": -8.72
     },
     {
       "symbol": "SOXX",
       "label": "Semiconductors ETF",
-      "price": 143.13,
-      "date": "2026-12-23",
-      "chg1dPct": 1.79,
-      "chg30dPct": 2.08
+      "price": 141.76,
+      "date": "2026-12-24",
+      "chg1dPct": -0.96,
+      "chg30dPct": 10.22
     },
     {
       "symbol": "ANT",
       "label": "Anthropic",
-      "price": 152.91,
-      "date": "2026-12-23",
-      "chg1dPct": 10.92,
-      "chg30dPct": 74.48
+      "price": 157.05,
+      "date": "2026-12-24",
+      "chg1dPct": 2.71,
+      "chg30dPct": 91.73
     },
     {
       "symbol": "GC=F",
@@ -1263,7 +1263,7 @@
       "label": "US bank failure by Jan 31, 2027",
       "question": "US bank failure by January 31, 2027?",
       "probPct": 27.5,
-      "volumeUsd": 2439,
+      "volumeUsd": 2459,
       "resolved": false,
       "url": "https://polymarket.com/event/us-bank-failure-byptptpt-20261128"
     },
@@ -1271,7 +1271,7 @@
       "slug": "cisa-issues-emergency-directive-byptptpt",
       "label": "CISA emergency directive by Mar 2027",
       "question": "CISA emergency directive issued by March 31, 2027?",
-      "probPct": 69,
+      "probPct": 68.5,
       "volumeUsd": 1370,
       "resolved": false,
       "url": "https://polymarket.com/event/cisa-issues-emergency-directive-byptptpt"
@@ -1281,7 +1281,7 @@
       "label": "US recession by end of 2027",
       "question": "US recession by end of 2027?",
       "probPct": 30.5,
-      "volumeUsd": 76769,
+      "volumeUsd": 77059,
       "resolved": false,
       "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760"
     }
@@ -1291,50 +1291,50 @@
       {
         "article": "Bank_run",
         "label": "Bank run",
-        "latestViews": 1042,
-        "baselineAvgViews": 386,
-        "surgeRatio": 1.99
+        "latestViews": 1597,
+        "baselineAvgViews": 393,
+        "surgeRatio": 2.49
       },
       {
         "article": "Cyberattack",
         "label": "Cyberattack",
-        "latestViews": 371,
-        "baselineAvgViews": 358,
-        "surgeRatio": 1.04
+        "latestViews": 232,
+        "baselineAvgViews": 356,
+        "surgeRatio": 1
       },
       {
         "article": "Post-quantum_cryptography",
         "label": "Post-quantum cryptography",
-        "latestViews": 1439,
-        "baselineAvgViews": 6192,
+        "latestViews": 1109,
+        "baselineAvgViews": 6013,
         "surgeRatio": 0.24
       },
       {
         "article": "Technological_unemployment",
         "label": "Technological unemployment",
-        "latestViews": 155,
-        "baselineAvgViews": 145,
-        "surgeRatio": 1.08
+        "latestViews": 134,
+        "baselineAvgViews": 146,
+        "surgeRatio": 1.05
       }
     ],
     "newsVelocity": [
       {
         "topic": "cash-panic",
-        "last24h": 12,
-        "total7d": 57,
-        "acceleration": 1.6
+        "last24h": 11,
+        "total7d": 65,
+        "acceleration": 1.22
       },
       {
         "topic": "ai-cyber-capabilities",
-        "last24h": 10,
+        "last24h": 9,
         "total7d": 100,
-        "acceleration": 0.67
+        "acceleration": 0.59
       },
       {
         "topic": "ai-labor-productivity",
-        "last24h": 16,
+        "last24h": 6,
         "total7d": 100,
-        "acceleration": 1.14
+        "acceleration": 0.38
       }
     ]
   }
