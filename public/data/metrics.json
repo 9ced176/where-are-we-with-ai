@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:37:13.602Z",
+  "generatedAt": "2026-12-26T17:03:24.868Z",
   "metr": {
     "sourceUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
     "benchmarkName": "METR-Horizon-v1.1",
@@ -1262,7 +1262,7 @@
       "slug": "us-bank-failure-byptptpt-20261128",
       "label": "US bank failure by Jan 31, 2027",
       "question": "US bank failure by January 31, 2027?",
-      "probPct": 27,
+      "probPct": 26,
       "volumeUsd": 2459,
       "resolved": false,
       "url": "https://polymarket.com/event/us-bank-failure-byptptpt-20261128"
@@ -1280,8 +1280,8 @@
       "slug": "us-recession-by-end-of-2027-20260807185409760",
       "label": "US recession by end of 2027",
       "question": "US recession by end of 2027?",
-      "probPct": 30.5,
-      "volumeUsd": 77059,
+      "probPct": 30,
+      "volumeUsd": 77482,
       "resolved": false,
       "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760"
     }
@@ -1291,50 +1291,50 @@
       {
         "article": "Bank_run",
         "label": "Bank run",
-        "latestViews": 1597,
-        "baselineAvgViews": 393,
-        "surgeRatio": 2.49
+        "latestViews": 3251,
+        "baselineAvgViews": 409,
+        "surgeRatio": 3.65
       },
       {
         "article": "Cyberattack",
         "label": "Cyberattack",
-        "latestViews": 232,
-        "baselineAvgViews": 356,
-        "surgeRatio": 1
+        "latestViews": 260,
+        "baselineAvgViews": 360,
+        "surgeRatio": 0.94
       },
       {
         "article": "Post-quantum_cryptography",
         "label": "Post-quantum cryptography",
-        "latestViews": 1109,
-        "baselineAvgViews": 6013,
-        "surgeRatio": 0.24
+        "latestViews": 847,
+        "baselineAvgViews": 6034,
+        "surgeRatio": 0.22
       },
       {
         "article": "Technological_unemployment",
         "label": "Technological unemployment",
-        "latestViews": 134,
-        "baselineAvgViews": 146,
-        "surgeRatio": 1.05
+        "latestViews": 145,
+        "baselineAvgViews": 144,
+        "surgeRatio": 1.09
       }
     ],
     "newsVelocity": [
       {
         "topic": "cash-panic",
-        "last24h": 12,
-        "total7d": 67,
-        "acceleration": 1.31
+        "last24h": 2,
+        "total7d": 63,
+        "acceleration": 0.2
       },
       {
         "topic": "ai-cyber-capabilities",
-        "last24h": 9,
+        "last24h": 5,
         "total7d": 100,
-        "acceleration": 0.59
+        "acceleration": 0.32
       },
       {
         "topic": "ai-labor-productivity",
-        "last24h": 6,
+        "last24h": 3,
         "total7d": 100,
-        "acceleration": 0.38
+        "acceleration": 0.19
       }
     ]
   }
