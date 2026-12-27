@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T17:03:24.868Z",
+  "generatedAt": "2026-12-27T17:35:32.552Z",
   "metr": {
     "sourceUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
     "benchmarkName": "METR-Horizon-v1.1",
@@ -1242,10 +1242,10 @@
     {
       "symbol": "GC=F",
       "label": "Gold Futures",
-      "price": 3646.7,
+      "price": 3651.5,
       "date": "2026-12-24",
-      "chg1dPct": 0.78,
-      "chg30dPct": 2.38
+      "chg1dPct": 0.91,
+      "chg30dPct": 2.52
     }
   ],
   "polymarket": [
@@ -1262,8 +1262,8 @@
       "slug": "us-bank-failure-byptptpt-20261128",
       "label": "US bank failure by Jan 31, 2027",
       "question": "US bank failure by January 31, 2027?",
-      "probPct": 26,
-      "volumeUsd": 2459,
+      "probPct": 28,
+      "volumeUsd": 2652,
       "resolved": false,
       "url": "https://polymarket.com/event/us-bank-failure-byptptpt-20261128"
     },
@@ -1280,8 +1280,8 @@
       "slug": "us-recession-by-end-of-2027-20260807185409760",
       "label": "US recession by end of 2027",
       "question": "US recession by end of 2027?",
-      "probPct": 30,
-      "volumeUsd": 77482,
+      "probPct": 29.5,
+      "volumeUsd": 77485,
       "resolved": false,
       "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760"
     }
@@ -1291,38 +1291,38 @@
       {
         "article": "Bank_run",
         "label": "Bank run",
-        "latestViews": 3251,
-        "baselineAvgViews": 409,
-        "surgeRatio": 3.65
+        "latestViews": 1673,
+        "baselineAvgViews": 425,
+        "surgeRatio": 3.94
       },
       {
         "article": "Cyberattack",
         "label": "Cyberattack",
-        "latestViews": 260,
-        "baselineAvgViews": 360,
-        "surgeRatio": 0.94
+        "latestViews": 309,
+        "baselineAvgViews": 367,
+        "surgeRatio": 0.85
       },
       {
         "article": "Post-quantum_cryptography",
         "label": "Post-quantum cryptography",
-        "latestViews": 847,
-        "baselineAvgViews": 6034,
-        "surgeRatio": 0.22
+        "latestViews": 737,
+        "baselineAvgViews": 6069,
+        "surgeRatio": 0.19
       },
       {
         "article": "Technological_unemployment",
         "label": "Technological unemployment",
-        "latestViews": 145,
-        "baselineAvgViews": 144,
-        "surgeRatio": 1.09
+        "latestViews": 156,
+        "baselineAvgViews": 147,
+        "surgeRatio": 1.03
       }
     ],
     "newsVelocity": [
       {
         "topic": "cash-panic",
-        "last24h": 2,
-        "total7d": 63,
-        "acceleration": 0.2
+        "last24h": 1,
+        "total7d": 64,
+        "acceleration": 0.1
       },
       {
         "topic": "ai-cyber-capabilities",
@@ -1332,9 +1332,9 @@
       },
       {
         "topic": "ai-labor-productivity",
-        "last24h": 3,
+        "last24h": 2,
         "total7d": 100,
-        "acceleration": 0.19
+        "acceleration": 0.12
       }
     ]
   }
