@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:35:32.552Z",
+  "generatedAt": "2026-12-28T21:46:07.004Z",
   "metr": {
     "sourceUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
     "benchmarkName": "METR-Horizon-v1.1",
@@ -947,19 +947,15 @@
   },
   "banking": {
     "cash": {
-      "latestDate": "2026-12-16",
-      "latestLevelB": 2524.29,
-      "recent1wDeltaB": 5.74,
-      "recent4wDeltaB": 27.43,
-      "recent4wPct": 1.1,
-      "seasonalMean4wPct": 0.34,
-      "seasonalStd4wPct": 0.26,
-      "zScore": 2.95,
+      "latestDate": "2026-12-23",
+      "latestLevelB": 2529.47,
+      "recent1wDeltaB": 5.18,
+      "recent4wDeltaB": 25.82,
+      "recent4wPct": 1.03,
+      "seasonalMean4wPct": 0.51,
+      "seasonalStd4wPct": 0.37,
+      "zScore": 1.43,
       "series58w": [
-        {
-          "date": "2025-11-12",
-          "value": 2422.54
-        },
         {
           "date": "2025-11-19",
           "value": 2422.33
@@ -1187,65 +1183,69 @@
         {
           "date": "2026-12-16",
           "value": 2524.29
+        },
+        {
+          "date": "2026-12-23",
+          "value": 2529.47
         }
       ]
     },
-    "allBankDepositsB": 20000,
-    "allBankDepositsDate": "2026-12-09",
-    "smallBankDepositsB": 5723.8,
-    "smallBankDepositsDate": "2026-12-09",
-    "smallBankDeposits4wPct": 0.41,
-    "discountWindowB": 8.92,
-    "discountWindowDate": "2026-12-16"
+    "allBankDepositsB": 19922,
+    "allBankDepositsDate": "2026-12-16",
+    "smallBankDepositsB": 5710.6,
+    "smallBankDepositsDate": "2026-12-16",
+    "smallBankDeposits4wPct": 0.1,
+    "discountWindowB": 10.25,
+    "discountWindowDate": "2026-12-23"
   },
   "markets": [
     {
       "symbol": "KRE",
       "label": "Regional Banks ETF",
-      "price": 61.54,
-      "date": "2026-12-24",
-      "chg1dPct": 0.87,
-      "chg30dPct": -11.78
+      "price": 61.48,
+      "date": "2026-12-28",
+      "chg1dPct": -0.1,
+      "chg30dPct": -11.96
     },
     {
       "symbol": "^VIX",
       "label": "Volatility Index",
-      "price": 14.82,
-      "date": "2026-12-24",
-      "chg1dPct": -5.48,
-      "chg30dPct": -47.61
+      "price": 15.43,
+      "date": "2026-12-28",
+      "chg1dPct": 4.12,
+      "chg30dPct": -42.43
     },
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 141.83,
-      "date": "2026-12-24",
-      "chg1dPct": 0.72,
-      "chg30dPct": -8.72
+      "price": 141.85,
+      "date": "2026-12-28",
+      "chg1dPct": 0.01,
+      "chg30dPct": -4.99
     },
     {
       "symbol": "SOXX",
       "label": "Semiconductors ETF",
-      "price": 141.76,
-      "date": "2026-12-24",
-      "chg1dPct": -0.96,
-      "chg30dPct": 10.22
+      "price": 142.61,
+      "date": "2026-12-28",
+      "chg1dPct": 0.6,
+      "chg30dPct": 11.43
     },
     {
       "symbol": "ANT",
       "label": "Anthropic",
-      "price": 157.05,
-      "date": "2026-12-24",
-      "chg1dPct": 2.71,
-      "chg30dPct": 91.73
+      "price": 154.16,
+      "date": "2026-12-28",
+      "chg1dPct": -1.84,
+      "chg30dPct": 86.21
     },
     {
       "symbol": "GC=F",
       "label": "Gold Futures",
-      "price": 3651.5,
-      "date": "2026-12-24",
-      "chg1dPct": 0.91,
-      "chg30dPct": 2.52
+      "price": 3605.9,
+      "date": "2026-12-28",
+      "chg1dPct": -1.12,
+      "chg30dPct": 1.98
     }
   ],
   "polymarket": [
@@ -1262,8 +1262,8 @@
       "slug": "us-bank-failure-byptptpt-20261128",
       "label": "US bank failure by Jan 31, 2027",
       "question": "US bank failure by January 31, 2027?",
-      "probPct": 28,
-      "volumeUsd": 2652,
+      "probPct": 24.5,
+      "volumeUsd": 2707,
       "resolved": false,
       "url": "https://polymarket.com/event/us-bank-failure-byptptpt-20261128"
     },
@@ -1271,8 +1271,8 @@
       "slug": "cisa-issues-emergency-directive-byptptpt",
       "label": "CISA emergency directive by Mar 2027",
       "question": "CISA emergency directive issued by March 31, 2027?",
-      "probPct": 69,
-      "volumeUsd": 1370,
+      "probPct": 57,
+      "volumeUsd": 1390,
       "resolved": false,
       "url": "https://polymarket.com/event/cisa-issues-emergency-directive-byptptpt"
     },
@@ -1281,7 +1281,7 @@
       "label": "US recession by end of 2027",
       "question": "US recession by end of 2027?",
       "probPct": 29.5,
-      "volumeUsd": 77485,
+      "volumeUsd": 77690,
       "resolved": false,
       "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760"
     }
@@ -1291,50 +1291,44 @@
       {
         "article": "Bank_run",
         "label": "Bank run",
-        "latestViews": 1673,
-        "baselineAvgViews": 425,
-        "surgeRatio": 3.94
+        "latestViews": 710,
+        "baselineAvgViews": 446,
+        "surgeRatio": 3.71
       },
       {
         "article": "Cyberattack",
         "label": "Cyberattack",
-        "latestViews": 309,
-        "baselineAvgViews": 367,
-        "surgeRatio": 0.85
+        "latestViews": 211,
+        "baselineAvgViews": 374,
+        "surgeRatio": 0.74
       },
       {
         "article": "Post-quantum_cryptography",
         "label": "Post-quantum cryptography",
-        "latestViews": 737,
-        "baselineAvgViews": 6069,
-        "surgeRatio": 0.19
+        "latestViews": 796,
+        "baselineAvgViews": 6089,
+        "surgeRatio": 0.16
       },
       {
         "article": "Technological_unemployment",
         "label": "Technological unemployment",
-        "latestViews": 156,
+        "latestViews": 150,
         "baselineAvgViews": 147,
-        "surgeRatio": 1.03
+        "surgeRatio": 1
       }
     ],
     "newsVelocity": [
       {
         "topic": "cash-panic",
-        "last24h": 1,
-        "total7d": 64,
-        "acceleration": 0.1
+        "last24h": 4,
+        "total7d": 61,
+        "acceleration": 0.42
       },
       {
         "topic": "ai-cyber-capabilities",
-        "last24h": 5,
+        "last24h": 11,
         "total7d": 100,
-        "acceleration": 0.32
-      },
-      {
-        "topic": "ai-labor-productivity",
-        "last24h": 2,
-        "total7d": 100,
-        "acceleration": 0.12
+        "acceleration": 0.74
       }
     ]
   }
