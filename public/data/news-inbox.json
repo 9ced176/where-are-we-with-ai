@@ -1,192 +1,192 @@
 {
-  "generatedAt": "2026-12-30T23:40:13.320Z",
+  "generatedAt": "2026-12-31T19:11:31.912Z",
   "feeds": [
     {
       "topic": "cash-panic",
-      "last24h": 4,
-      "acceleration": 0.5,
+      "last24h": 8,
+      "acceleration": 1.02,
       "items": [
         {
           "title": "Prompt Finance and the Coming Agentic Bank Run - Brownstone Research",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkxMb1U3VGl6Szh0ZE5weVk4M0FxdnRqdndkSG1wTVZEMXpCMks4NTA3Tm1ZV1BJSDVJdWhVS0ppYWJpbzMxNjFwblo4UHR4T2hLYXAzWkk5ZS01TjktS3dRbDhYRl9OV2IwQndRRFZRZmZtTUFnMnVJS05nUlZKWmhQN1dtSlJFWHg3N1pueEd0dk10NGNOWVUzbkNsVmZa?oc=5",
           "pubDate": "Wed, 30 Dec 2026 17:07:07 GMT",
           "source": "Brownstone Research",
-          "ageHours": 6.6
+          "ageHours": 26.1
         },
         {
           "title": "Keep Cash at Home: ECB Advice and Payment-Continuity Risk - Cloud Security Alliance (CSA)",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT0ZBU3JKR1FVWm8ySXQ1V0x5YnN0ZFpxSFJVdnliT1ktTnU4WGlYYUplX0lQU3lNYWh3VXNJSDFReHNsbmt0eDJsekZac25rQkZxVVVkRmE1RFFSY0Fob3k1UFFjWG5EVjNyZTZwTW9GT21VLTVfREF1YjliRnhDTXFJNDRBN3JXamFjSV9FNndyUW9fOFF6MkJOYVEwdXhZVlhOdDV6RmdaV3BQZ3c?oc=5",
           "pubDate": "Sun, 27 Dec 2026 08:00:00 GMT",
           "source": "Cloud Security Alliance (CSA)",
-          "ageHours": 87.7
+          "ageHours": 107.2
         },
         {
           "title": "Cyberattacks on banks worldwide prompt calls to keep cash at home - Nation Thailand",
           "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTmw0YnhyQzhIamtLSHBhQ2RkNlVWd1FaOV9NZmJ5UTdEYkxrU0xSWTA2U2YzU3g4WGlXdDJIUmdHMW5adGNaLU5PbE9vMURRY2puX1lnMnNrb2tDT1Nn?oc=5",
           "pubDate": "Fri, 25 Dec 2026 00:26:00 GMT",
           "source": "Nation Thailand",
-          "ageHours": 143.2
+          "ageHours": 162.8
+        },
+        {
+          "title": "Athletes prepare for 50th annual Amway River Bank Run in Grand Rapids - WOODTV.com",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdUlXVC1weTdGY2lwN2RwX1I1NENtUjNmd1BLOVROLTlzLWdTckxWX1REOU0xOVU2akNjTDBhMHB0SUcwSm95ZEpxM2RRQXp1UndKNHhaaTRCajIyeWVDc2lMZUxtbnF0MWw2SzdPT19EOUtjd2g1NENDb2Z6NV9BaFBSWGhJc2gzOXJiMzhQUVhWR2JEdS05TEVJU3Q3LVhVOHZjTUZ3VzNtWXNfVEpfYm5DUnBVRnFURkZnUDItbWZuVGtxd1HSAcsBQVVfeXFMTnZ3NkRjSEhObjJOeU4zblhKNkxESTBuTVkyNi1FU3E0dW5OLVV1dEhKRkItclB1Vy1vZ0xVNzFUM05oSzRpV3RLN3ZNZkVPaW1MdDA2ZlUtR090UEdEdlI4MmloTmstVmsta0tZaFlOU1pham9aUjhBcHA5YjJjSVBXME5sbDZWa2VtQTlUZnN0R1NlcC1HSnItNlEyNl9yNFNHY3BrdTY5RkFXZGU5ZDdRQkFzbkpXcC1peVc0R0EzOGRYQ3pQTGJreTQ?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 16:40:05 GMT",
+          "source": "WOODTV.com",
+          "ageHours": 2.5
         },
         {
           "title": "Wall Street fears a bank run as AI-assisted cyberattacks surge: FT - Oninvest",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVmx2aHFVSmhoQXI1SEVhcEJSY3BPRWJOakEtV2w0NjdQUVk2cnFkb2hIRThWMVlvRk91d0xVVzlEeDlNQUlteTJjX0JjdUxPSms1bFNDTldzZzJpbFVoOERFUHB4X3pSa3pFX1hTQmQ2c2t3RHRlUmVOMmZ0eEFGV3YxdzR0WFhBN2VuelpXRExGTDlzM1QyZTIxalB2dw?oc=5",
           "pubDate": "Fri, 25 Dec 2026 16:02:34 GMT",
           "source": "Oninvest",
-          "ageHours": 127.6
-        },
-        {
-          "title": "Rob Breakenridge: How the Liberals accidentally triggered a Christmas bank run - National Post",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYnE3RUZLa0o2bnNISzJWLVZXYVVPblJydENTNHY4SUdTNEs4MkJ6dGp0X0Q5Yy04STVONUJ6REVVUEljZDBrYkhlMDU3cWpxT2RaWjdKcVR6OWNyTHVOQ3Vod2hxZU8tWmZIMmN4blM0NHhnSHY3bTdlYUtiT1N6dW9paGZrbkpHX0pmODZZRm5OVHpVUm9ib1NvMjRnU1RNSEF1LWhoMUNwVU11ZmlPcQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 14:23:24 GMT",
-          "source": "National Post",
-          "ageHours": 57.3
+          "ageHours": 147.1
         },
         {
           "title": "Demand for cash jumps in Canada after cyber-attack warning - BBC",
           "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11Qm9wbnlvVzAtVlhkUi1mZ1pqN21ya0VVaHJYQWJyekNpMVlneVNUMWJOa3lIYjlMbk1yWGpSYU9KWnlBY0lYWGlCTnRVQ25kZUZLNWk5dnpzOXc?oc=5",
           "pubDate": "Thu, 24 Dec 2026 19:16:27 GMT",
           "source": "BBC",
-          "ageHours": 148.4
+          "ageHours": 167.9
+        },
+        {
+          "title": "Italy reports surge in cyberattacks on banks, energy and IT firms - The Mighty 790 KFGO",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMmhpV0FiZmN5ckRqQ05EZ3FWVzJyZElabi00UlpsbVhtZlMyX1pNMm1KZDRSdjdnZkNKM1VEeWR1Y2xka0s5NUlzSnctVkFtWi0wYlFQRFJmZFFoOGoxRkViZjZ3U2JHNkN4VGZHQUZmSnRLNVdaaXAyd0JWRS02b0o5bFh6ZkQ5eC03Wm5wanpIMGxGN2ROcA?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 21:20:56 GMT",
+          "source": "The Mighty 790 KFGO",
+          "ageHours": 21.8
         },
         {
           "title": "Muddled government messaging leads to Christmas bank run; how large families make it work in Canada; and more - Yahoo News Canada",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOekU2anQ4Tmx1RXdiNzFWbHlPek9vNnhScU1DZVBsZWJZdmdvQmc4aXdGZWdTRkcwYmtXaDl3VFJEejh4dkN2UDc1azg0bVZZLTJUWS1VWmxPZWdhZmRRemhieE5OeHZqNXU0ZTRRQTNxZ0wzVTBIQ1dyZnItU0k5cXJLb3hBY1JNODZTMTlB?oc=5",
           "pubDate": "Thu, 24 Dec 2026 22:08:34 GMT",
           "source": "Yahoo News Canada",
-          "ageHours": 145.5
-        },
-        {
-          "title": "Cheapest Way to Get Foreign Cash: Banks, Airports and ATMs Compared - Newsweek",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdlFHWTZ6Q0piVS1yVUdROGVwLVBsUlVrR3UyR2ZlTVQ4TnUzNXoyOUVldXB0SmlqaDUyaUVuSUJuSDZnSktsX2EzOGk0SHBXWm84clFqOEFJS0xKVzd4dXEtdzZJVElQNEtlY0E3LTVCYS1FVGxJdEpJTFJhNUdYS2Z6eHAxek5iNjFFVVAxX0ZyeldoVm9QX3hENHBibkpa?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 12:00:00 GMT",
-          "source": "Newsweek",
-          "ageHours": 131.7
+          "ageHours": 165
         }
       ]
     },
     {
       "topic": "ai-cyber-capabilities",
-      "last24h": 34,
-      "acceleration": 3.09,
+      "last24h": 29,
+      "acceleration": 2.45,
       "items": [
         {
           "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack - The Hacker News",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcGVkNzJXWUUxTHVwSzZRRlVRWW9ZWG01Ry1CX3A3dnNYaWVaUHI5aUlocUMzNE9TZVFqMExFSExPa2lPb0JzMXNDdVRGZVpqc0U2SXNsTHN6X3RDSmVYSUVQZ2RuM0RYcGI1QkhRWUdtWjc2ZGZYTV9ma3VKWExfemhnRQ?oc=5",
           "pubDate": "Tue, 29 Dec 2026 16:11:00 GMT",
           "source": "The Hacker News",
-          "ageHours": 31.5
+          "ageHours": 51
+        },
+        {
+          "title": "After 2026, year marked by growing digital security threats from AI, cyberattack threats expected to intensify in 2027: expert - ABC7 Chicago",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONXdmMXBIaDlaY0VMRXBnMVVnQmlFcjVrMEhRYlNQeFZpb1IwYTB3RlVtbkhYOHMtU045b25vZlZ2T2Nwb1c5RUEzY2Rzd0JONEF4LWdFTEdyQUZwTk5EdzVhR3h0RTZvNTVQSFNlM19FdDJRbjdtR29xLXVxdlJDb2dVVUN5Y29zSHZSVDdMY3ctYS1tWEJfcGY1bFgxY2FwZG1yVllnOFNUUG1jclJ4cTNDZHZHYllISzV5aXB6Uk14M29IMlMxWTNVU1RoZTjSAdQBQVVfeXFMTVI3UVhTQ2VvblhKMzNHZEozMFdOM3FwVWRVN2J2VXNqME0wVmZ4OVh6RS1DSVZzU0JSbE84Rk15RHB2WF9Ia3V3Uk9CZ2hKQUtKaWJqR2IwVXVVRlNxT0VRd292VUdfZkFPaEhCRFlXd3ZQSXN2QTdVRFotUmhlS084Z2U1NnFTYThGVFJuYUs0di05TmdoeFdpRjgwUGwzOGlmMFZQT3h5UGFZazlIZTc0dHl3dE83RFpaRkhBUmhEeFJkRG0wWnROcDRvZkxyc3kzaEM?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 01:02:16 GMT",
+          "source": "ABC7 Chicago",
+          "ageHours": 18.2
+        },
+        {
+          "title": "AI Warnings Trigger a Push to Replace the World’s Cryptography - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONllxSjhsVi1ReUNTZzUyUWF0SkEyUjl2TkpGbldhN1ZmS3lvLWUwOFlJazE4MkZCOGtjNDktdVQxU1NkNzRqS2piWTNGeDVNXy1tX092NGZVNTh5OG01XzBJemtFcC1sVFprekRsLWRjWk1iemtxRmdzay1uMUZhMlZvLXN3WU9RSEFmd2o4ekZIeGV1d3U2a1hfS0RlSEJDTmNEMVZhd25iZk9qTG56cXdtQQ?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 22:00:07 GMT",
+          "source": "Bloomberg.com",
+          "ageHours": 21.2
         },
         {
           "title": "Google follows Anthropic in blocking AI from breaking 'widely used cryptography' - Yahoo Finance",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM0JLYUxpYzV4aXNNSEhKT2U0aHcxWWtndXpXcDZwcVowczFnTV8yclNGcWo0MTdiZ0dvYzlrdzNRSW9kclowQjVJR19SdXpQLUpqYXBmNmZsU19hV1RQZGFxSVVIRzM2NjRKQlk2VG82ckVSWmVkdk9kdm1hWWpzNS1Uci11Ukh4dG5sYlNjWWNEbXNWSlNJQ2NSdzl6anhQYk5FT05acDgzVVNoV3BoY2xTdWNRRDB1eVpxSFV4RHVWTGphOFhDcS1QQTlGRHlVaFp0ZQ?oc=5",
           "pubDate": "Mon, 28 Dec 2026 14:12:22 GMT",
           "source": "Yahoo Finance",
-          "ageHours": 57.5
+          "ageHours": 77
         },
         {
-          "title": "France’s Mistral AI Suffered Cyberattack in November, AFP Says - Bloomberg",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS2dINm84VnJMMFE3WnVJazFOSDN2R1VfUGVFU1JCY1lzdXlXWDZSYzdLM0lLLWliYllzekE2NFJMaFE2amtpdldXUFRLeS1qSVM2Q1diWkt1MDdvZ3QtajRLNUdkbHo3YnRCSFItcEFidHktYTJoVVA0bmpXRjdIMmx2VF9NT3VFaXFPTl93OHkyR1RxMnhoQ09aVmFJc1U0WldzWmtKeENXaHpoalQ4d1Rn?oc=5",
-          "pubDate": "Sun, 27 Dec 2026 23:35:51 GMT",
-          "source": "Bloomberg",
-          "ageHours": 72.1
+          "title": "US officials detail cryptography most at risk from recent AI labs’ discoveries - Nextgov/FCW",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeUdBZndhWGtOSktXZk8xUmtpVWZvaUJPTGJIcHMwb0pfZ3UtZzY1VzZRVVByTXFIVUF0TWdDaWZ3TEF6aExOdmltbVNjSjNLbVp1aGp4RUFFbUlIZk1zRHB5cVc1d2t6eXdMbUEzT25BZlI1bV9Na0hLWTlKQ1lZZGxNTmtpQVdITHZReHBleTRrdjJEYlBuSWFNWDE2MU5KYnN1NTl3Ul82bEtKREUtZkp1X3g1TWFOeFowZ1JIYTk?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 22:00:00 GMT",
+          "source": "Nextgov/FCW",
+          "ageHours": 21.2
+        },
+        {
+          "title": "After AI cyberattack, Orlando Health's medical record system moves toward recovery - WUSF",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb2lxNW1mZ25kM2x0U1ZEYjFFalh3WEJCYlZsX25LWG9JRzhJTk5ET0dmMF8yYk9qYTdYc3FCR25UTDlQbGZyWllvUzd2b1hZOW51b1BDSHk4QUFGRWZxVWhDQnNLSW5IVEZIRXFNbDJNaWs2a1hYMnNPRDAwRHFzNEVkSnkyTWREREZuTjU3bG90N28tVWQ0a1RhWWt6TjBPS1VpUWc5M0pvdnpTZVdzbC1jdEJlOFpwMmtBb0FHYzgxUmt1VGVydGNQWS0?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 15:18:00 GMT",
+          "source": "WUSF",
+          "ageHours": 3.9
+        },
+        {
+          "title": "Anthropic blocks attempted cyberattack following Google AI code theft - Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYXFQQU1VZk9faDF4TDU5eUdEdXlHbmw1R1pVQkZKM19CSUhrNDBNTE91SWo5cEFCNkpaNzRDQkJhSlAyVS1iYXgzcklNUF9lMEpjbjNnenhPa1A4WnNiY3BuMHg1UFRVbi1JMFJFNWo4OWdHVzI5eVg3cnVTaVk2d21oNFptemJGOUVTUlRuSlFDaWotc3dlWVpMQXNScWpaVEsxSUx4ZVQ?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 08:58:53 GMT",
+          "source": "Euronews.com",
+          "ageHours": 10.2
         },
         {
           "title": "Hackers steal code for two Gemini AI models in cyberattack on Google - CNBC",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkJrYVlPQUNjR2l2NDhIZUxTczhzT1VfdVBPbmVDWXUxMHROQndDQTdkOTFILUctSTlRckc2YVZlOUVPMWtDMERXSmdvOWZyVFlQMlNWN1RZN3ViMnZHRzhFSl8tbGNNUjFtekFHalJZMmoxUzVKNjEyUUh1REJzYmFGOV9saGdQMG96MFlPU2xoSnk2SGc4VEJQVDd0bm1tY2FfTEJTYzBScXg2WTBrVA?oc=5",
           "pubDate": "Tue, 29 Dec 2026 15:26:00 GMT",
           "source": "CNBC",
-          "ageHours": 32.2
-        },
-        {
-          "title": "Orlando Health restoring systems after AI-powered cyberattack - Healthcare IT News",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUTF4M1lnYTN1N3d2bTZKUTVoNU9Ed3JZdHcwRW12cmpTbDJ6MFhISnFKMWJkN1JBbFgxNm1sdlRoZmgtN2xvUEZneU9ybzBrdE1ydVJuTXFsMXVjNUFHRmt5UXBmdWpYX3JTNFRORzZRbDZBczJ5Qy1VQ1MtY0VsWUxWeHNtclZKSlJxRFdxekFhb3daUHRxb0FmX1RCb0Vx?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 19:17:25 GMT",
-          "source": "Healthcare IT News",
-          "ageHours": 52.4
-        },
-        {
-          "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack - BleepingComputer",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYlRxdExvdVpZb0M2dGV2YVhlaWFUc0lDR280eVpfbGNYSjFXVzZUV2t0RE1fUEtpNzFOdkNoZmtGMUp3S20tVk9sbEVkMlM1bDV6dVhUYmYxbTVfZEdleTl0c3ZQdUlON0o2LW9fTzdfLU03bGhMcWRQUkctZ1c5M0hqQV84UWVrd21jRTF4blJXYVBXSGdDYWxsQTZYN0lWbkE?oc=5",
-          "pubDate": "Sat, 26 Dec 2026 16:49:38 GMT",
-          "source": "BleepingComputer",
-          "ageHours": 102.8
-        },
-        {
-          "title": "Orlando Health acknowledges ‘AI-enabled’ cyberattack on health system - Orlando Sentinel",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXVEMUJxSmwyUjhnczlBanExVW9GU1FfVkZOXy01QW1BaTZzV3ZnWThHdmpDQmd1Zl9aUkNqRC1PZWJDYldHTFZZT1ZNVGJyR2ZfTUFfa19kdVRCNW1LczVaNFpBU0QtY09OYWhUNzdtQWQ2ZG41Smo0eHZ3VS1naGNpUm1LdnNfUlFmQ3NYZDEzNTdUVUl6UDRPS1FJUXNTdUZIRVZSSkIyZ0xiY1BLag?oc=5",
-          "pubDate": "Fri, 25 Dec 2026 06:00:06 GMT",
-          "source": "Orlando Sentinel",
-          "ageHours": 137.7
-        },
-        {
-          "title": "AI firm Mistral hit by cyberattack, underscoring hacking threats - Semafor",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHdYSmo5c21PeFYzdVRsSFZuc05lZU5FSWIwLS1ub1ZyQjQ1dHF4cmNZeVZlbE82dWdxZHJrMnFBaGZ2R0hjWmpiVWstTE5GOFdfNHNUU3lzTnp6THAxTGRFMkNRY1NWbjRlTmVXbjZoLWFOd2JaaTZ3VHJxRWo4UVhDQ3NuaTRKVDNmckU3Q2pIOXM4bUtZVldrMm1BM1FxbFhCMWswRHd4dw?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 11:17:00 GMT",
-          "source": "Semafor",
-          "ageHours": 60.4
+          "ageHours": 51.8
         }
       ]
     },
     {
       "topic": "ai-labor-productivity",
-      "last24h": 25,
-      "acceleration": 2,
+      "last24h": 27,
+      "acceleration": 2.22,
       "items": [
         {
           "title": "AI doesn’t seem to have lifted productivity - The Economist",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjVKZUpOMFd3QkYxOVJmaU5NbXZaQkxxYUhVeU9PZnJlaTAxQTIzWWk3NjhLQ3FaX3ltRHdEdjFFeFozUzdXbVpYVk95YUtmR0dWWEVIWG1tdzlTeWx3M01vOEd2S2txb2xVQVFtRDFmR2sxbW9Hem9PMXRIcVUySGFXYzBNbmRLbzRMM0pQam0xWGJPUUd1NkUtQnRsYnhidUxz?oc=5",
           "pubDate": "Wed, 30 Dec 2026 11:08:31 GMT",
           "source": "The Economist",
-          "ageHours": 12.5
+          "ageHours": 32.1
+        },
+        {
+          "title": "US judge will not block Meta layoffs allegedly guided by AI tools - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUVBOWENwVnBXRDNrLVNNRlJodVEyd2t2UGQwYm5yRENockhkS0dWWTFoTlhiRzV3bGMzUlVBT2pkUWFPUnN4Qk5nRkMzaWdobDlhN0Fxc1g3QllGVnJzaEwyTmxiTGxmMFNlaDJYcGVDWXlRRVJlLW9RdWRRZEpibzhqWGRKTnViY0JqMmpwYk1tX3R6NEk2WURFNE44MFd2b1ZBWFJDSEtlbzFRMlh5aGF2cEhMblBEX0E?oc=5",
+          "pubDate": "Wed, 30 Dec 2026 18:45:29 GMT",
+          "source": "Reuters",
+          "ageHours": 24.4
         },
         {
           "title": "‘AI is now a big part of layoffs': These were the countries hit hardest by tech layoffs in 2026 - TechRadar",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN082Q0pNbEhwMlU2SUVtLWltWllBSjRibnNncVpuVGFtVmJZUHVXcFEzcmlNc0RreEJzQzdWSm5wc25TSjFkRkJaZEwxTzBVNWlTbTF1am43Nk9LaEphWktvdUFzTERsQkRTOU4xQ3VkY3VGOC1PWVZlWmppUlpBeHJyMHR1Q09EQlpoTHdGTFpTRE02bEVsbENiSHVGNEp3Q3o5bWd2SnR4bnZxc01YdmtObTVJUzhFNGZ0Z2U1NA?oc=5",
           "pubDate": "Mon, 28 Dec 2026 14:05:00 GMT",
           "source": "TechRadar",
-          "ageHours": 57.6
+          "ageHours": 77.1
+        },
+        {
+          "title": "Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring - Every CRS Report",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByeFdGRFhpaDRXWWhrYjg2Q0xSRkpRTC1PbTBGbjJRUUpMSDdnS1QwWF8xV1hYSlV1bHhmb0hlcWV3NGRneU1kRFZSV29ZSW1YeE9PQzVZZ2xCV2xybUQ0SQ?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 08:00:00 GMT",
+          "source": "Every CRS Report",
+          "ageHours": 59.2
+        },
+        {
+          "title": "This CEO tripled her productivity with AI as her daughter at Dartmouth dreaded it - Fortune",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTnBNRldpUnRScnQyQk91bzN6aWxkZkw2M0lybUFZOHNmTWVyTlRMWWJsY3VES05hUTVwdmlvTXJmallYaEpFT1FrWEgyd1FJVTZ4akhPTW56UEt2ZnVrbEE1UDlIWEh3YUdmT3Bkc0JmNWZkejJMZUY0WW53aFVLSVZKSC10b1JpWnNLeldRWGlDcjktYWFzZ21Wc0pCQXR0?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 11:00:00 GMT",
+          "source": "Fortune",
+          "ageHours": 8.2
         },
         {
           "title": "From AI to unlimited PTO, why some tech workers are thinking twice about taking a vacation - Business Insider",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3owb0w0U2hzTWZnWnc4TGpyQ3VGektVenpvX3N2X2doOFVWOXZnVFlIZzlTQUxORHRrTzBTM2hoNjdxMDc2Mmxrbm9zcl9OUjVvS2FFS1ZFSjVEekw1b09SZXpnajVYb0ZVdHMtT1NyZ21NWlRqd3RaYlRvaUMyUTRiWS1MNnhPUnc?oc=5",
           "pubDate": "Fri, 25 Dec 2026 10:34:00 GMT",
           "source": "Business Insider",
-          "ageHours": 133.1
+          "ageHours": 152.6
+        },
+        {
+          "title": "Silicon Valley’s tech workers faced a new reality in 2026: AI boom, shrinking workforces - Los Angeles Times",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOHF3ZFFDT1U5dko0N001Z2NjM1ZJNmdyV0N3eDBvODR2dWh1Z2VpRGZaak9KYlNWYm9vVGhfX2htejdVTDlSdzFDUG9tUkxEbFp3MnRpZVA2N3pqYjNQRW5ENmJFUXdsOGxZQURYRnFlOG1wYkxNUFRqRlJrdXdkdkw2bkJLQ053YVNrdmhuRU9mVkFDRy0tdVMzN19tTGtab2FpWHRRVllEUUdKaHpDbnJ5RHpmVWY3VS14dDRxSQ?oc=5",
+          "pubDate": "Thu, 31 Dec 2026 11:00:00 GMT",
+          "source": "Los Angeles Times",
+          "ageHours": 8.2
         },
         {
           "title": "New California laws take aim at AI layoffs and workplace surveillance - cbs8.com",
           "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZVBJNlpMc3ZQdG5ibUNWUWhtOGdSd0luNW5KaXZ4Vk5VZzhtaUt0cDNtRXVxckxIWlUxNEFMWUhTdHBsQWF2bkNZTEp4Z3hrZ1ZjUG1ESTB0eDJRQkRRdXJwSlIyTzZtNFhLWVZqdXJjYnlXZ2otSmFMSzVKcnNnLW1DZGhnQXM5X2JjNHpRaWpFQlNHdVFJdkQwczQzRDkwNk1LT2xhZFNFZ19hcEh1bDVqUDBtR3NEX3NmRHRBNmszRm1JblRBR1RkQmxLWVYzWTB1ZXJOY3c0S2VsSkRvTU5YYVM?oc=5",
           "pubDate": "Mon, 28 Dec 2026 01:31:00 GMT",
           "source": "cbs8.com",
-          "ageHours": 70.2
-        },
-        {
-          "title": "Tech layoffs 2026: Tracking the job losses across Spotify, Qualcomm, Amazon, Intel, Apple, Meta and others - Yahoo Tech",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNb29sLTdIdHBpTlpEU095blRnYkt4V0N5YzBsSlFrdnRjME5FWEQwY3dOaVpQU19jWFdDaUJMeXo4VFlRaG9od0hxbEdyQnR6N1NITmVQNVBrM0tOdTRxYWp2V0J1UkRWeWhJcnFQSU96M1lIYUFZanNDeWVoRVR5dHFRRmEwQ1Nlbk9NN2pqcTZlRHNYYnUzbFo0VzVGYUZUSU03TEk1UGE2QjU0SmhrS3VQNjZTWjR2dnBjSldORnpNOHBjcU4zUDkyTXQzcGZUeGd0Q1dQRDdfelY2LUNsZ3NRTE42d2NZQTZSdzhMUHRxMFRGWEJjZzJSZnQ?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 21:38:14 GMT",
-          "source": "Yahoo Tech",
-          "ageHours": 2
-        },
-        {
-          "title": "Beyond AI productivity: How a ‘supercompany’ ignites human potential - TechTarget",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM0tBU01zR3doeTVwOWNSckZWY3JTQ1Y4N2NtUHJhblo0MlFvSlNCMVZCT2xRLW1OZTRGWGc3ck1adWtmSW8teDBQdUxINUNMWUdIaVloVTliOTVXVjlOV0ZBMmNlTl9FbWlxM2lDV0dnWmhJUW5fRUxxcUlEVXRPVU4yWmt4MWIxWVJRc29IcDFpWG51aFpyQTRtNWQ5RHlrb1ZWeTMwTkI?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 10:16:42 GMT",
-          "source": "TechTarget",
-          "ageHours": 61.4
-        },
-        {
-          "title": "No Widespread AI Layoffs, But Some Sectors Show Hiring Dips - Legis1",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1RZGdpXzVCdlRBdkNkQTQ3T1NueHZTeXRqWnc0d3dzdGNmMU56azNObUwtRDRJTzZFanBzc2t5ZVJscjVUN256VDFwYzBCYW1tVlJwdWdHT3ZlSHNDbVBwUHBjSklHU1RCQkNNZnFyVWVhOXphY0dRRA?oc=5",
-          "pubDate": "Wed, 30 Dec 2026 16:48:17 GMT",
-          "source": "Legis1",
-          "ageHours": 6.9
-        },
-        {
-          "title": "Fortune commentators’ predictions for 2027: CEOs 'need to find their inner Trump' - Fortune",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYm9tLUZYcThLaENLX1UwZlA1Q0lQNUJUck92VmhXbU95S2E5Zk5SVDltZ25oNW85NUx5YUVfbFpPSjd2RU51LVAwdHFzdk9ra0J5aUR1T1ViRTZxU1Z6eFloSVA4NTVqbXBpeW9VQzVVQkQ5SkpSeVY5NDU1UmZhdXdManZtb1MyaDBXQmZuM1pDMGJQR2x1OFZnV0pQdWphY1NzNTdxRXQ?oc=5",
-          "pubDate": "Mon, 28 Dec 2026 13:00:00 GMT",
-          "source": "Fortune",
-          "ageHours": 58.7
+          "ageHours": 89.7
         }
       ]
     },
@@ -196,60 +196,60 @@
       "acceleration": 0.21,
       "items": [
         {
+          "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+          "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "pubDate": "Thu, 31 Dec 26 12:00:00 +0000",
+          "source": "cisa",
+          "ageHours": 7.2
+        },
+        {
           "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
           "pubDate": "Wed, 30 Dec 26 12:00:00 +0000",
           "source": "cisa",
-          "ageHours": 11.7
+          "ageHours": 31.2
         },
         {
           "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
           "pubDate": "Tue, 29 Dec 26 12:00:00 +0000",
           "source": "cisa",
-          "ageHours": 35.7
+          "ageHours": 55.2
         },
         {
           "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
           "pubDate": "Mon, 28 Dec 26 12:00:00 +0000",
           "source": "cisa",
-          "ageHours": 59.7
+          "ageHours": 79.2
         },
         {
           "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
           "pubDate": "Wed, 23 Dec 26 12:00:00 +0000",
           "source": "cisa",
-          "ageHours": 179.7
+          "ageHours": 199.2
         },
         {
           "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
           "pubDate": "Tue, 22 Dec 26 12:00:00 +0000",
           "source": "cisa",
-          "ageHours": 203.7
+          "ageHours": 223.2
         },
         {
           "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
           "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
           "pubDate": "Fri, 18 Dec 26 12:00:00 +0000",
           "source": "cisa",
-          "ageHours": 299.7
+          "ageHours": 319.2
         },
         {
           "title": "Inductive Automation Ignition",
           "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
           "pubDate": "Thu, 17 Dec 26 12:00:00 +0000",
           "source": "cisa",
-          "ageHours": 323.7
-        },
-        {
-          "title": "Lantronix Inc. EDS5000",
-          "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-          "pubDate": "Thu, 17 Dec 26 12:00:00 +0000",
-          "source": "cisa",
-          "ageHours": 323.7
+          "ageHours": 343.2
         }
       ]
     }

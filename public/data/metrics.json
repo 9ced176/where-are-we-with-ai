@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:40:13.320Z",
+  "generatedAt": "2026-12-31T19:11:31.912Z",
   "metr": {
     "sourceUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
     "benchmarkName": "METR-Horizon-v1.1",
@@ -941,8 +941,8 @@
       "yoyPct": 7.9
     },
     "initialClaimsK": {
-      "date": "2026-12-19",
-      "value": 181
+      "date": "2026-12-26",
+      "value": 188
     }
   },
   "banking": {
@@ -1202,50 +1202,50 @@
     {
       "symbol": "KRE",
       "label": "Regional Banks ETF",
-      "price": 60.1,
-      "date": "2026-12-30",
-      "chg1dPct": -1.77,
-      "chg30dPct": -13.43
+      "price": 59.67,
+      "date": "2026-12-31",
+      "chg1dPct": -0.72,
+      "chg30dPct": -13.38
     },
     {
       "symbol": "^VIX",
       "label": "Volatility Index",
-      "price": 16.82,
-      "date": "2026-12-30",
-      "chg1dPct": 8.17,
-      "chg30dPct": -23.41
+      "price": 18.59,
+      "date": "2026-12-31",
+      "chg1dPct": 10.52,
+      "chg30dPct": -3.48
     },
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 136.67,
-      "date": "2026-12-30",
-      "chg1dPct": -2.46,
-      "chg30dPct": -10.41
+      "price": 134.35,
+      "date": "2026-12-31",
+      "chg1dPct": -1.7,
+      "chg30dPct": -14.25
     },
     {
       "symbol": "SOXX",
       "label": "Semiconductors ETF",
-      "price": 137.82,
-      "date": "2026-12-30",
-      "chg1dPct": -1.54,
-      "chg30dPct": -0.07
+      "price": 134.9,
+      "date": "2026-12-31",
+      "chg1dPct": -2.12,
+      "chg30dPct": -6.88
     },
     {
       "symbol": "ANT",
       "label": "Anthropic",
-      "price": 153.37,
-      "date": "2026-12-30",
-      "chg1dPct": 2.02,
-      "chg30dPct": 44.08
+      "price": 144.16,
+      "date": "2026-12-31",
+      "chg1dPct": -6.01,
+      "chg30dPct": 30.16
     },
     {
       "symbol": "GC=F",
       "label": "Gold Futures",
-      "price": 3534.5,
-      "date": "2026-12-30",
-      "chg1dPct": -0.83,
-      "chg30dPct": -3.58
+      "price": 3590.8,
+      "date": "2026-12-31",
+      "chg1dPct": 1.62,
+      "chg30dPct": -1.02
     }
   ],
   "polymarket": [
@@ -1262,7 +1262,7 @@
       "slug": "us-bank-failure-byptptpt-20261128",
       "label": "US bank failure by Jan 31, 2027",
       "question": "US bank failure by January 31, 2027?",
-      "probPct": 30.5,
+      "probPct": 31,
       "volumeUsd": 2777,
       "resolved": false,
       "url": "https://polymarket.com/event/us-bank-failure-byptptpt-20261128"
@@ -1271,7 +1271,7 @@
       "slug": "cisa-issues-emergency-directive-byptptpt",
       "label": "CISA emergency directive by Mar 2027",
       "question": "CISA emergency directive issued by March 31, 2027?",
-      "probPct": 54.5,
+      "probPct": 51,
       "volumeUsd": 1400,
       "resolved": false,
       "url": "https://polymarket.com/event/cisa-issues-emergency-directive-byptptpt"
@@ -1280,7 +1280,7 @@
       "slug": "us-recession-by-end-of-2027-20260807185409760",
       "label": "US recession by end of 2027",
       "question": "US recession by end of 2027?",
-      "probPct": 29,
+      "probPct": 29.5,
       "volumeUsd": 78526,
       "resolved": false,
       "url": "https://polymarket.com/event/us-recession-by-end-of-2027-20260807185409760"
@@ -1291,50 +1291,50 @@
       {
         "article": "Bank_run",
         "label": "Bank run",
-        "latestViews": 399,
-        "baselineAvgViews": 518,
-        "surgeRatio": 2.53
+        "latestViews": 406,
+        "baselineAvgViews": 627,
+        "surgeRatio": 1.18
       },
       {
         "article": "Cyberattack",
         "label": "Cyberattack",
-        "latestViews": 318,
-        "baselineAvgViews": 366,
-        "surgeRatio": 0.78
+        "latestViews": 380,
+        "baselineAvgViews": 362,
+        "surgeRatio": 0.86
       },
       {
         "article": "Post-quantum_cryptography",
         "label": "Post-quantum cryptography",
-        "latestViews": 1083,
-        "baselineAvgViews": 6110,
+        "latestViews": 1043,
+        "baselineAvgViews": 6089,
         "surgeRatio": 0.15
       },
       {
         "article": "Technological_unemployment",
         "label": "Technological unemployment",
-        "latestViews": 171,
+        "latestViews": 177,
         "baselineAvgViews": 148,
-        "surgeRatio": 1.05
+        "surgeRatio": 1.09
       }
     ],
     "newsVelocity": [
       {
         "topic": "cash-panic",
-        "last24h": 4,
-        "total7d": 52,
-        "acceleration": 0.5
+        "last24h": 8,
+        "total7d": 55,
+        "acceleration": 1.02
       },
       {
         "topic": "ai-cyber-capabilities",
-        "last24h": 34,
+        "last24h": 29,
         "total7d": 100,
-        "acceleration": 3.09
+        "acceleration": 2.45
       },
       {
         "topic": "ai-labor-productivity",
-        "last24h": 25,
+        "last24h": 27,
         "total7d": 100,
-        "acceleration": 2
+        "acceleration": 2.22
       }
     ]
   }
