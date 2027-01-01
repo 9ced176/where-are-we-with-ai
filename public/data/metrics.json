@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:10:54.629Z",
+  "generatedAt": "2027-01-01T21:11:29.728Z",
   "metr": {
     "sourceUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
     "benchmarkName": "METR-Horizon-v1.1",
@@ -1262,7 +1262,7 @@
       "slug": "us-bank-failure-byptptpt-20261128",
       "label": "US bank failure by Jan 31, 2027",
       "question": "US bank failure by January 31, 2027?",
-      "probPct": 23.5,
+      "probPct": 22.5,
       "volumeUsd": 3587,
       "resolved": false,
       "url": "https://polymarket.com/event/us-bank-failure-byptptpt-20261128"
@@ -1320,21 +1320,21 @@
     "newsVelocity": [
       {
         "topic": "cash-panic",
-        "last24h": 2,
+        "last24h": 1,
         "total7d": 46,
-        "acceleration": 0.27
+        "acceleration": 0.13
       },
       {
         "topic": "ai-cyber-capabilities",
-        "last24h": 11,
+        "last24h": 7,
         "total7d": 100,
-        "acceleration": 0.74
+        "acceleration": 0.45
       },
       {
         "topic": "ai-labor-productivity",
-        "last24h": 23,
+        "last24h": 19,
         "total7d": 100,
-        "acceleration": 1.79
+        "acceleration": 1.41
       }
     ]
   }
