@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:11:31.912Z",
+  "generatedAt": "2027-01-01T02:06:55.871Z",
   "metr": {
     "sourceUrl": "https://metr.org/assets/benchmark_results_1_1.yaml",
     "benchmarkName": "METR-Horizon-v1.1",
@@ -947,19 +947,15 @@
   },
   "banking": {
     "cash": {
-      "latestDate": "2026-12-23",
-      "latestLevelB": 2529.47,
-      "recent1wDeltaB": 5.18,
-      "recent4wDeltaB": 25.82,
-      "recent4wPct": 1.03,
-      "seasonalMean4wPct": 0.51,
-      "seasonalStd4wPct": 0.37,
-      "zScore": 1.43,
+      "latestDate": "2026-12-30",
+      "latestLevelB": 2536.46,
+      "recent1wDeltaB": 6.99,
+      "recent4wDeltaB": 20.61,
+      "recent4wPct": 0.82,
+      "seasonalMean4wPct": 0.66,
+      "seasonalStd4wPct": 0.42,
+      "zScore": 0.39,
       "series58w": [
-        {
-          "date": "2025-11-19",
-          "value": 2422.33
-        },
         {
           "date": "2025-11-26",
           "value": 2422.73
@@ -1187,65 +1183,69 @@
         {
           "date": "2026-12-23",
           "value": 2529.47
+        },
+        {
+          "date": "2026-12-30",
+          "value": 2536.46
         }
       ]
     },
-    "allBankDepositsB": 19922,
-    "allBankDepositsDate": "2026-12-16",
-    "smallBankDepositsB": 5710.6,
-    "smallBankDepositsDate": "2026-12-16",
-    "smallBankDeposits4wPct": 0.1,
-    "discountWindowB": 10.25,
-    "discountWindowDate": "2026-12-23"
+    "allBankDepositsB": 20024.9,
+    "allBankDepositsDate": "2026-12-23",
+    "smallBankDepositsB": 5726,
+    "smallBankDepositsDate": "2026-12-23",
+    "smallBankDeposits4wPct": 0.26,
+    "discountWindowB": 13.05,
+    "discountWindowDate": "2026-12-30"
   },
   "markets": [
     {
       "symbol": "KRE",
       "label": "Regional Banks ETF",
-      "price": 59.67,
-      "date": "2026-12-31",
-      "chg1dPct": -0.72,
-      "chg30dPct": -13.38
+      "price": 60.1,
+      "date": "2026-12-30",
+      "chg1dPct": -1.77,
+      "chg30dPct": -13.43
     },
     {
       "symbol": "^VIX",
       "label": "Volatility Index",
-      "price": 18.59,
+      "price": 17.69,
       "date": "2026-12-31",
-      "chg1dPct": 10.52,
-      "chg30dPct": -3.48
+      "chg1dPct": 5.17,
+      "chg30dPct": -8.15
     },
     {
       "symbol": "NVDA",
       "label": "NVIDIA",
-      "price": 134.35,
-      "date": "2026-12-31",
-      "chg1dPct": -1.7,
-      "chg30dPct": -14.25
+      "price": 136.67,
+      "date": "2026-12-30",
+      "chg1dPct": -2.46,
+      "chg30dPct": -10.41
     },
     {
       "symbol": "SOXX",
       "label": "Semiconductors ETF",
-      "price": 134.9,
-      "date": "2026-12-31",
-      "chg1dPct": -2.12,
-      "chg30dPct": -6.88
+      "price": 137.82,
+      "date": "2026-12-30",
+      "chg1dPct": -1.54,
+      "chg30dPct": -0.07
     },
     {
       "symbol": "ANT",
       "label": "Anthropic",
-      "price": 144.16,
-      "date": "2026-12-31",
-      "chg1dPct": -6.01,
-      "chg30dPct": 30.16
+      "price": 153.37,
+      "date": "2026-12-30",
+      "chg1dPct": 2.02,
+      "chg30dPct": 44.08
     },
     {
       "symbol": "GC=F",
       "label": "Gold Futures",
-      "price": 3590.8,
+      "price": 3588.9,
       "date": "2026-12-31",
-      "chg1dPct": 1.62,
-      "chg30dPct": -1.02
+      "chg1dPct": 1.56,
+      "chg30dPct": -1.07
     }
   ],
   "polymarket": [
@@ -1271,7 +1271,7 @@
       "slug": "cisa-issues-emergency-directive-byptptpt",
       "label": "CISA emergency directive by Mar 2027",
       "question": "CISA emergency directive issued by March 31, 2027?",
-      "probPct": 51,
+      "probPct": 52,
       "volumeUsd": 1400,
       "resolved": false,
       "url": "https://polymarket.com/event/cisa-issues-emergency-directive-byptptpt"
@@ -1292,28 +1292,28 @@
         "article": "Bank_run",
         "label": "Bank run",
         "latestViews": 406,
-        "baselineAvgViews": 627,
-        "surgeRatio": 1.18
+        "baselineAvgViews": 636,
+        "surgeRatio": 1.17
       },
       {
         "article": "Cyberattack",
         "label": "Cyberattack",
         "latestViews": 380,
-        "baselineAvgViews": 362,
+        "baselineAvgViews": 359,
         "surgeRatio": 0.86
       },
       {
         "article": "Post-quantum_cryptography",
         "label": "Post-quantum cryptography",
         "latestViews": 1043,
-        "baselineAvgViews": 6089,
+        "baselineAvgViews": 6154,
         "surgeRatio": 0.15
       },
       {
         "article": "Technological_unemployment",
         "label": "Technological unemployment",
         "latestViews": 177,
-        "baselineAvgViews": 148,
+        "baselineAvgViews": 149,
         "surgeRatio": 1.09
       }
     ],
@@ -1321,20 +1321,20 @@
       {
         "topic": "cash-panic",
         "last24h": 8,
-        "total7d": 55,
-        "acceleration": 1.02
+        "total7d": 52,
+        "acceleration": 1.09
       },
       {
         "topic": "ai-cyber-capabilities",
-        "last24h": 29,
+        "last24h": 22,
         "total7d": 100,
-        "acceleration": 2.45
+        "acceleration": 1.69
       },
       {
         "topic": "ai-labor-productivity",
-        "last24h": 27,
+        "last24h": 29,
         "total7d": 100,
-        "acceleration": 2.22
+        "acceleration": 2.45
       }
     ]
   }
